@@ -7,11 +7,11 @@
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
   *{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,sans-serif}
-  body{display:flex;flex-direction:column;height:100vh;background:#6b7280;color:#111827}
+  body{display:flex;flex-direction:column;height:100vh;background:#d1d5db;color:#111827}
   header{background:#991b1b;color:white;padding:12px 16px}
   header h1{font-size:19px}
   header p{font-size:12px;opacity:.85}
-  #filters{display:flex;gap:6px;flex-wrap:wrap;padding:10px;background:#6b7280}
+  #filters{display:flex;gap:6px;flex-wrap:wrap;padding:10px;background:#d1d5db}
   #filters button{background:#e5e7eb;color:#111827;border:1px solid #9ca3af;padding:8px 14px;border-radius:999px;cursor:pointer;font-size:14px;font-weight:600}
   #filters button.active{background:#111827;color:white;border-color:#111827}
   #search{margin:0 10px 10px;padding:11px;border:1px solid #9ca3af;border-radius:10px;width:calc(100% - 20px);font-size:15px;background:#e5e7eb;outline:none;color:#111827}
@@ -50,7 +50,25 @@ const farben = {"AED":"#dc2626","Luftrettung":"#7c3aed","Seenotretter":"#0369a1"
 const emojis = {"AED":"❤️","Luftrettung":"🚁","Seenotretter":"🛟","Malteser":"⛑️","Johanniter":"➕","Feuerwehr":"🚒","Polizei":"🚓","Klinik":"🏥","DRK":"🩸","ASB":"🟡","THW":"🔵","Apotheke":"💊","Wasserwacht":"🏊"};
 let alleOrte = [];
 let markerLayer = L.layerGroup().addTo(map);
-let aktivFilter = "Alle";
+let aktivFilter = null;
+let geladeneDateien = new Set();
+
+const dateiProKategorie = {
+  "Seenotretter": "seenotretter.json",
+  "Wasserwacht": "wasserwacht.json",
+  "Luftrettung": "luftrettung.json",
+  "Malteser": "malteser.json",
+  "Johanniter": "johanniter.json",
+  "Feuerwehr": "feuerwehr.json",
+  "AED": "aed.json",
+  "Polizei": "polizei.json",
+  "Klinik": "klinik.json",
+  "DRK": "drk.json",
+  "ASB": "asb.json",
+  "THW": "thw.json",
+  "Apotheke": "apotheke.json"
+};
+
 function zeigeFehler(text){ const el=document.getElementById('fehler'); el.style.display='block'; el.textContent=text; }
 let cache = {};
 try{ cache = JSON.parse(localStorage.getItem('emergency_geocache') || '{}'); }catch(e){ cache = {}; }
@@ -64,37 +82,72 @@ async function geocode(adresse){
   }catch(e){}
   return null;
 }
+
+async function ladeDatei(datei){
+  if(geladeneDateien.has(datei)) return;
+  geladeneDateien.add(datei);
+  document.getElementById('countText').textContent = 'Lade ' + datei + '... bitte kurz warten';
+  document.getElementById('ladeFortschritt').style.width = '10%';
+  try{
+    const r = await fetch(datei);
+    if(!r.ok) throw new Error(datei + ' nicht gefunden (404)');
+    const teil = await r.json();
+    if(!Array.isArray(teil)) throw new Error(datei + ' ist kein Array');
+    let geladen = 0;
+    for(let o of teil){
+      alleOrte.push(o);
+      const pos = await geocode(o.adresse);
+      if(pos){ o._lat=pos[0]; o._lng=pos[1]; }
+      geladen++;
+      document.getElementById('ladeFortschritt').style.width = Math.round(geladen/teil.length*100) + "%";
+      if(geladen % 5 === 0) zeigeOrte();
+      if(!cache[o.adresse]) await new Promise(r=>setTimeout(r, 200));
+    }
+    document.getElementById('ladeFortschritt').style.width = '100%';
+    setTimeout(()=>{ document.getElementById('ladeFortschritt').style.width = '0%'; }, 800);
+  }catch(e){
+    zeigeFehler('Fehler in ' + datei + ': ' + e.message + '\nDatei auf https://jsonlint.com prüfen');
+  }
+  zeigeOrte();
+}
+
 function baueFilter(){
   const box = document.getElementById('filters');
   box.innerHTML = '';
-  const alleKats = ["Alle","AED","Luftrettung","Seenotretter","Malteser","Johanniter","Feuerwehr","Polizei","Klinik","DRK","ASB","THW","Apotheke","Wasserwacht"];
-  const vorhandene = new Set(alleOrte.map(o=>o.kategorie));
+  const alleKats = ["AED","Luftrettung","Seenotretter","Malteser","Johanniter","Feuerwehr","Polizei","Klinik","DRK","ASB","THW","Apotheke","Wasserwacht"];
   alleKats.forEach(k=>{
-    if(k!=="Alle" && alleOrte.length>0 && !vorhandene.has(k)) return;
     const b = document.createElement('button');
     b.type = 'button';
-    b.textContent = (k==="Alle" ? "Alle" : (emojis[k]||"")+" "+k);
-    if(k==="Alle") b.classList.add('active');
-    b.onclick = ()=>{
+    b.textContent = (emojis[k]||"")+" "+k;
+    if(k===aktivFilter) b.classList.add('active');
+    b.onclick = async ()=>{
       aktivFilter=k;
       document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('active'));
       b.classList.add('active');
+      if(dateiProKategorie[k]){
+        await ladeDatei(dateiProKategorie[k]);
+      }
       zeigeOrte();
     };
     box.appendChild(b);
   });
 }
+
 function zeigeOrte(){
   markerLayer.clearLayers();
+  if(!aktivFilter){
+    document.getElementById('countText').textContent = '👆 Bitte oben eine Kategorie wählen, z.B. Wasserwacht oder Luftrettung';
+    return;
+  }
   const bounds = map.getBounds();
   const suche = document.getElementById('search').value.toLowerCase();
   let sichtbar = 0, gesamtMitPos = 0;
   alleOrte.forEach(o=>{
     if(!o._lat) return;
+    if(o.kategorie!==aktivFilter) return;
     gesamtMitPos++;
-    const passtFilter = aktivFilter==="Alle" || o.kategorie===aktivFilter;
     const passtSuche = (o.name+" "+o.stadt+" "+o.adresse).toLowerCase().includes(suche);
-    if(!passtFilter || !passtSuche) return;
+    if(!passtSuche) return;
     if(!suche && !bounds.contains([o._lat, o._lng])) return;
     sichtbar++;
     const farbe = farben[o.kategorie] || "#111827";
@@ -102,34 +155,26 @@ function zeigeOrte(){
     const m = L.marker([o._lat,o._lng],{icon}).addTo(markerLayer);
     m.bindPopup(`<b>${emojis[o.kategorie]||""} ${o.name}</b><br>${o.kategorie} • ${o.stadt}<br>${o.adresse}<br>${o.zeiten||""}<br>${o.notiz||""}<br>${o.telefon?`<br><a href="tel:${o.telefon}">📞 ${o.telefon}</a>`:""}<br><a href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(o.adresse)}" target="_blank">➡️ Route starten</a>`);
   });
-  document.getElementById('countText').textContent = suche ? `${sichtbar} Treffer für "${suche}"` : `${sichtbar} Orte in diesem Kartenausschnitt • ${gesamtMitPos} geladen`;
+  document.getElementById('countText').textContent = suche ? `${sichtbar} Treffer für "${suche}" in ${aktivFilter}` : `${sichtbar} ${aktivFilter} in diesem Kartenausschnitt • ${gesamtMitPos} geladen`;
 }
 map.on('moveend', zeigeOrte);
-baueFilter();
+
 async function ladeOrte(){
   try{
     const r = await fetch('orte.json');
-    if(!r.ok) throw new Error('orte.json nicht gefunden (Fehler ' + r.status + ')');
+    if(!r.ok) throw new Error('orte.json nicht gefunden');
     const data = await r.json();
-    if(!Array.isArray(data)) throw new Error('orte.json ist kein Array');
-    if(data.length===0) throw new Error('orte.json ist leer');
     alleOrte = data;
-    baueFilter();
-    let geladen = 0;
-    const zuLaden = data.filter(o => !cache[o.adresse]);
-    document.getElementById('cacheInfo').textContent = zuLaden.length===0 ? "⚡ Alles aus Cache" : `${data.length - zuLaden.length} aus Cache, ${zuLaden.length} neu...`;
     for(let o of data){
       const pos = await geocode(o.adresse);
       if(pos){ o._lat=pos[0]; o._lng=pos[1]; }
-      geladen++;
-      document.getElementById('ladeFortschritt').style.width = Math.round(geladen/data.length*100) + "%";
-      if(geladen % 5 === 0 || geladen === data.length) zeigeOrte();
-      if(!cache[o.adresse]) await new Promise(r=>setTimeout(r, 200));
     }
-    zeigeOrte();
+    baueFilter();
+    document.getElementById('countText').textContent = '👆 Bitte oben eine Kategorie wählen, z.B. Wasserwacht oder Luftrettung';
   }catch(err){
-    zeigeFehler('⚠️ FEHLER: ' + err.message + '\n\n1. index.html + orte.json müssen im GLEICHEN Ordner liegen\n2. Nicht per Doppelklick öffnen - über Github Pages oder Live Server öffnen\n3. orte.json prüfen auf https://jsonlint.com');
-    document.getElementById('countText').textContent = 'Keine Orte geladen - siehe rote Fehlermeldung oben';
+    zeigeFehler('⚠️ FEHLER: ' + err.message + '\n\n1. index.html + alle .json müssen im GLEICHEN Ordner liegen\n2. Nicht per Doppelklick öffnen - über Github Pages öffnen\n3. orte.json prüfen auf https://jsonlint.com');
+    baueFilter();
+    document.getElementById('countText').textContent = 'Keine Basis-Datei geladen - aber Filter funktionieren trotzdem';
   }
 }
 ladeOrte();
