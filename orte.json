@@ -52,5 +52,501 @@
     "telefon": "112",
     "zeiten": "24h",
     "notiz": "Hauptfeuerwache"
+  },
+  {
+    "name": "Seenotretter Station Borkum",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafenstraße 1, 26757 Borkum",
+    "stadt": "Borkum",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungskreuzer - Nordsee"
+  },
+  {
+    "name": "Seenotretter Station Juist",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 26571 Juist",
+    "stadt": "Juist",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Nordsee"
+  },
+  {
+    "name": "Seenotretter Station Norderney",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 26548 Norderney",
+    "stadt": "Norderney",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungskreuzer - Nordsee"
+  },
+  {
+    "name": "Seenotretter Station Norddeich",
+    "kategorie": "Seenotretter",
+    "adresse": "Johann-Janssen-Padd, 26506 Norddeich",
+    "stadt": "Norddeich",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Nordsee"
+  },
+  {
+    "name": "Seenotretter Station Baltrum",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen Westdorf, 26579 Baltrum",
+    "stadt": "Baltrum",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Nordsee"
+  },
+  {
+    "name": "Seenotretter Station Langeoog",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 26465 Langeoog",
+    "stadt": "Langeoog",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Nordsee"
+  },
+  {
+    "name": "Seenotretter Station Neuharlingersiel",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 26427 Neuharlingersiel",
+    "stadt": "Neuharlingersiel",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Nordsee"
+  },
+  {
+    "name": "Seenotretter Station Wangerooge",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 26486 Wangerooge",
+    "stadt": "Wangerooge",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Nordsee"
+  },
+  {
+    "name": "Seenotretter Station Horumersiel",
+    "kategorie": "Seenotretter",
+    "adresse": "Zum Hafen 2, 26434 Horumersiel",
+    "stadt": "Horumersiel",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Nordsee"
+  },
+  {
+    "name": "Seenotretter Station Hooksiel",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 26434 Hooksiel",
+    "stadt": "Hooksiel",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungskreuzer - Nordsee"
+  },
+  {
+    "name": "Seenotretter Station Wilhelmshaven",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 26382 Wilhelmshaven",
+    "stadt": "Wilhelmshaven",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Nordsee"
+  },
+  {
+    "name": "Seenotretter Station Fedderwardersiel",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 26969 Fedderwardersiel",
+    "stadt": "Fedderwardersiel",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Nordsee"
+  },
+  {
+    "name": "Seenotretter Station Bremerhaven",
+    "kategorie": "Seenotretter",
+    "adresse": "Am Alten Vorhafen 12, 27568 Bremerhaven",
+    "stadt": "Bremerhaven",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungskreuzer - Nordsee"
+  },
+  {
+    "name": "Seenotretter Station Cuxhaven",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 27472 Cuxhaven",
+    "stadt": "Cuxhaven",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungskreuzer - Nordsee"
+  },
+  {
+    "name": "Seenotretter Station Brunsbüttel",
+    "kategorie": "Seenotretter",
+    "adresse": "Nordschleuse, 25709 Brunsbüttel",
+    "stadt": "Brunsbüttel",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Elbmündung"
+  },
+  {
+    "name": "Seenotretter Station Deutsche Bucht / Helgoland",
+    "kategorie": "Seenotretter",
+    "adresse": "Westkaje 1081, 27498 Helgoland",
+    "stadt": "Helgoland",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungskreuzer HERMANN MARWEDE - Nordsee"
+  },
+  {
+    "name": "Seenotretter Station Büsum",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 25761 Büsum",
+    "stadt": "Büsum",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungskreuzer - Nordsee"
+  },
+  {
+    "name": "Seenotretter Station Eiderdamm",
+    "kategorie": "Seenotretter",
+    "adresse": "Eidersperrwerk, 25764 Eiderdamm",
+    "stadt": "Eiderdamm",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Eider"
+  },
+  {
+    "name": "Seenotretter Station Nordstrand",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 25845 Nordstrand",
+    "stadt": "Nordstrand",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungskreuzer - Nordsee"
+  },
+  {
+    "name": "Seenotretter Station Amrum",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 25946 Wittdün auf Amrum",
+    "stadt": "Amrum",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungskreuzer - Nordsee"
+  },
+  {
+    "name": "Seenotretter Station Hörnum",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 25997 Hörnum",
+    "stadt": "Hörnum",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Sylt Süd"
+  },
+  {
+    "name": "Seenotretter Station List",
+    "kategorie": "Seenotretter",
+    "adresse": "Am Fähranleger 29, 25992 List",
+    "stadt": "List",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungskreuzer - Sylt Nord, nördlichste Station"
+  },
+  {
+    "name": "Seenotretter Station Langballigau",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 24376 Langballigau",
+    "stadt": "Langballigau",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Ostsee"
+  },
+  {
+    "name": "Seenotretter Station Gelting",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 24395 Gelting",
+    "stadt": "Gelting",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Ostsee"
+  },
+  {
+    "name": "Seenotretter Station Maasholm",
+    "kategorie": "Seenotretter",
+    "adresse": "Hauptstraße 43, 24404 Maasholm",
+    "stadt": "Maasholm",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungskreuzer - Schlei / Ostsee"
+  },
+  {
+    "name": "Seenotretter Station Olpenitz",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 24376 Olpenitz",
+    "stadt": "Olpenitz",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungskreuzer - Ostsee"
+  },
+  {
+    "name": "Seenotretter Station Damp",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 24351 Damp",
+    "stadt": "Damp",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Ostsee"
+  },
+  {
+    "name": "Seenotretter Station Schleswig",
+    "kategorie": "Seenotretter",
+    "adresse": "Am Hafen 5, 24837 Schleswig",
+    "stadt": "Schleswig",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Schlei"
+  },
+  {
+    "name": "Seenotretter Station Eckernförde",
+    "kategorie": "Seenotretter",
+    "adresse": "Vogelsang 13, 24340 Eckernförde",
+    "stadt": "Eckernförde",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Ostsee"
+  },
+  {
+    "name": "Seenotretter Station Schilksee",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 24159 Schilksee",
+    "stadt": "Schilksee",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Kieler Förde"
+  },
+  {
+    "name": "Seenotretter Station Laboe",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 24235 Laboe",
+    "stadt": "Laboe",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungskreuzer - Kieler Förde"
+  },
+  {
+    "name": "Seenotretter Station Lippe",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 23749 Lippe",
+    "stadt": "Lippe",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Ostsee"
+  },
+  {
+    "name": "Seenotretter Station Heiligenhafen",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 23774 Heiligenhafen",
+    "stadt": "Heiligenhafen",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Ostsee"
+  },
+  {
+    "name": "Seenotretter Station Großenbrode",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 23775 Großenbrode",
+    "stadt": "Großenbrode",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungskreuzer - Ostsee"
+  },
+  {
+    "name": "Seenotretter Station Puttgarden",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 23769 Puttgarden",
+    "stadt": "Puttgarden",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Fehmarn"
+  },
+  {
+    "name": "Seenotretter Station Grömitz",
+    "kategorie": "Seenotretter",
+    "adresse": "Yachthafen 12, 23743 Grömitz",
+    "stadt": "Grömitz",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungskreuzer - Lübecker Bucht"
+  },
+  {
+    "name": "Seenotretter Station Neustadt",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 23730 Neustadt in Holstein",
+    "stadt": "Neustadt",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Lübecker Bucht"
+  },
+  {
+    "name": "Seenotretter Station Travemünde",
+    "kategorie": "Seenotretter",
+    "adresse": "Leuchtenfeld, 23570 Travemünde",
+    "stadt": "Travemünde",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Lübecker Bucht"
+  },
+  {
+    "name": "Seenotretter Station Timmendorf / Poel",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 23999 Timmendorf",
+    "stadt": "Timmendorf",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Ostsee"
+  },
+  {
+    "name": "Seenotretter Station Kühlungsborn",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 18225 Kühlungsborn",
+    "stadt": "Kühlungsborn",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Ostsee"
+  },
+  {
+    "name": "Seenotretter Station Warnemünde",
+    "kategorie": "Seenotretter",
+    "adresse": "Am Strom 1, 18119 Warnemünde",
+    "stadt": "Warnemünde",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungskreuzer ARKONA - Ostsee"
+  },
+  {
+    "name": "Seenotretter Station Wustrow",
+    "kategorie": "Seenotretter",
+    "adresse": "Strandstraße 48, 18347 Wustrow",
+    "stadt": "Wustrow",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Ostsee / Bodden"
+  },
+  {
+    "name": "Seenotretter Station Prerow",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 18375 Prerow",
+    "stadt": "Prerow",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Darß"
+  },
+  {
+    "name": "Seenotretter Station Darßer Ort",
+    "kategorie": "Seenotretter",
+    "adresse": "Darßer Ort, 18375 Prerow",
+    "stadt": "Darßer Ort",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungskreuzer - Darß"
+  },
+  {
+    "name": "Seenotretter Station Zingst",
+    "kategorie": "Seenotretter",
+    "adresse": "Müggenburger Weg, 18374 Zingst",
+    "stadt": "Zingst",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Zingst"
+  },
+  {
+    "name": "Seenotretter Station Stralsund",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 18439 Stralsund",
+    "stadt": "Stralsund",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Strelasund"
+  },
+  {
+    "name": "Seenotretter Station Vitte / Hiddensee",
+    "kategorie": "Seenotretter",
+    "adresse": "Achtern Diek, 18565 Vitte",
+    "stadt": "Vitte",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Hiddensee"
+  },
+  {
+    "name": "Seenotretter Station Breege",
+    "kategorie": "Seenotretter",
+    "adresse": "Dorfstraße 21c, 18556 Breege",
+    "stadt": "Breege",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Rügen"
+  },
+  {
+    "name": "Seenotretter Station Glowe",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 18551 Glowe",
+    "stadt": "Glowe",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Rügen"
+  },
+  {
+    "name": "Seenotretter Station Sassnitz",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 18546 Sassnitz",
+    "stadt": "Sassnitz",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungskreuzer - Rügen"
+  },
+  {
+    "name": "Seenotretter Station Lauterbach",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 18581 Lauterbach",
+    "stadt": "Lauterbach",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Rügen"
+  },
+  {
+    "name": "Seenotretter Station Greifswalder Oie",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen Greifswalder Oie, 17493 Greifswalder Oie",
+    "stadt": "Greifswalder Oie",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungskreuzer - Ostsee"
+  },
+  {
+    "name": "Seenotretter Station Freest",
+    "kategorie": "Seenotretter",
+    "adresse": "Hafen, 17509 Freest",
+    "stadt": "Freest",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Greifswalder Bodden"
+  },
+  {
+    "name": "Seenotretter Station Zinnowitz",
+    "kategorie": "Seenotretter",
+    "adresse": "Dünenstraße 40, 17454 Zinnowitz",
+    "stadt": "Zinnowitz",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Usedom"
+  },
+  {
+    "name": "Seenotretter Station Ueckermünde",
+    "kategorie": "Seenotretter",
+    "adresse": "Am Kamigkrug, 17373 Ueckermünde",
+    "stadt": "Ueckermünde",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotrettungsboot - Stettiner Haff, östlichste Station"
   }
+]
 ]
