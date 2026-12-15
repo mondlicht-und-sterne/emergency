@@ -1,0 +1,56 @@
+[
+  {
+    "name": "AED - Hauptbahnhof Dresden",
+    "kategorie": "AED",
+    "adresse": "Wiener Platz 1, 01069 Dresden",
+    "stadt": "Dresden",
+    "telefon": "",
+    "zeiten": "24h zugänglich",
+    "notiz": "In der Haupthalle, neben Info"
+  },
+  {
+    "name": "Luftrettung Christoph 38 - Dresden",
+    "kategorie": "Luftrettung",
+    "adresse": "Fetscherstraße 74, 01307 Dresden",
+    "stadt": "Dresden",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF Luftrettung, Uniklinik Dresden"
+  },
+  {
+    "name": "Seenotretter Station Warnemünde",
+    "kategorie": "Seenotretter",
+    "adresse": "Am Strom 1, 18119 Warnemünde",
+    "stadt": "Warnemünde",
+    "telefon": "0381 - 521 09 42",
+    "zeiten": "24h",
+    "notiz": "DGzRS - Seenotkreuzer ARKONA"
+  },
+  {
+    "name": "Malteser Dresden",
+    "kategorie": "Malteser",
+    "adresse": "Leipziger Straße 33, 01097 Dresden",
+    "stadt": "Dresden",
+    "telefon": "0351 - 852 55 00",
+    "zeiten": "Mo-Fr 8-16 Uhr",
+    "notiz": "Rettungswache + Dienststelle"
+  },
+  {
+    "name": "Johanniter Dresden",
+    "kategorie": "Johanniter",
+    "adresse": "Stephensonstraße 12, 01257 Dresden",
+    "stadt": "Dresden",
+    "telefon": "0351 - 282 48 0",
+    "zeiten": "Mo-Fr 8-16 Uhr",
+    "notiz": "Rettungswache"
+  },
+  {
+    "name": "Feuerwehr Meißen",
+    "kategorie": "Feuerwehr",
+    "adresse": "Großenhainer Straße 21, 01662 Meißen",
+    "stadt": "Meißen",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "Hauptfeuerwache"
+  }
+]
