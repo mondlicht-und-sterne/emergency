@@ -87,7 +87,7 @@
       <li>Wenn kein Platz: vorsichtig in eine Einfahrt / auf einen Parkplatz.</li>
       <li>Nie einfach stehen bleiben und hoffen, dass es schon geht.</li>
     </ul>
-    <p style="margin-top:12px;background:#fef3c7;padding:10px;border-radius:8px"><b>15. Dez 2026:</b> mondstern musste auf dem Nachhauseweg dem Vordermann Lichthupe geben, damit der über Rot fährt - erst dann kam der Notarzt durch. Genau dafür ist diese Seite da. Danke, dass du Platz gemacht hast! ❤️</p>
+    <p style="margin-top:12px;background:#fef3c7;padding:10px;border-radius:8px"><b>Deine Geschichte:</b> Ein Nutzer musste auf dem Nachhauseweg dem Vordermann Lichthupe geben, damit der über Rot fährt - erst dann kam der Notarzt durch. Genau dafür ist diese Seite da. Danke, dass du Platz gemacht hast! ❤️</p>
     <button id="rgClose" onclick="schliesseRettungsgasse()">Verstanden - Ich mache Platz!</button>
   </div>
 </div>
@@ -105,6 +105,13 @@ let markerLayer = L.layerGroup().addTo(map);
 let aktivFilter = null;
 let geladeneDateien = new Set();
 const dateiProKategorie = {"Seenotretter":"seenotretter.json","Wasserwacht":"wasserwacht.json","Luftrettung":"luftrettung.json","Malteser":"malteser.json","Johanniter":"johanniter.json","Feuerwehr":"feuerwehr.json","AED":"aed.json","Polizei":"polizei.json","Notaufnahme":"notaufnahme.json","DRK":"drk.json","ASB":"asb.json","THW":"thw.json","Apotheke":"apotheke.json"};
+
+// WICHTIG: lat/lng direkt aus der JSON nehmen - KEIN Geocoding mehr nötig
+function setzePosition(o){
+  if(o.lat && o.lng){ o._lat = parseFloat(o.lat); o._lng = parseFloat(o.lng); return true; }
+  if(o._lat && o._lng) return true;
+  return false;
+}
 function zeigeFehler(text){ const el=document.getElementById('fehler'); el.style.display='block'; el.textContent=text; }
 let cache = {};
 try{ cache = JSON.parse(localStorage.getItem('emergency_geocache') || '{}'); }catch(e){ cache = {}; }
@@ -121,23 +128,25 @@ async function geocode(adresse){
 async function ladeDatei(datei){
   if(geladeneDateien.has(datei)) return;
   geladeneDateien.add(datei);
-  document.getElementById('countText').textContent = 'Lade ' + datei + '... bitte kurz warten';
-  document.getElementById('ladeFortschritt').style.width = '10%';
+  document.getElementById('countText').textContent = 'Lade ' + datei + '...';
+  document.getElementById('ladeFortschritt').style.width = '20%';
   try{
-    const r = await fetch(datei);
+    const r = await fetch(datei + '?v=' + Date.now());
     if(!r.ok) throw new Error(datei + ' nicht gefunden (404)');
     const teil = await r.json();
     if(!Array.isArray(teil)) throw new Error(datei + ' ist kein Array');
-    let geladen = 0;
+    let ohnePos = 0;
     for(let o of teil){
       alleOrte.push(o);
-      const pos = await geocode(o.adresse);
-      if(pos){ o._lat=pos[0]; o._lng=pos[1]; }
-      geladen++;
-      document.getElementById('ladeFortschritt').style.width = Math.round(geladen/teil.length*100) + "%";
-      if(geladen % 5 === 0) zeigeOrte(false);
-      if(!cache[o.adresse]) await new Promise(r=>setTimeout(r, 200));
+      // 1. Zuerst lat/lng aus JSON nehmen - das ist der schnelle Weg
+      if(!setzePosition(o)){
+        // 2. Nur wenn KEIN lat/lng da ist, ganz langsam geocoden als Notlösung
+        const pos = await geocode(o.adresse);
+        if(pos){ o._lat=pos[0]; o._lng=pos[1]; } else { ohnePos++; }
+        await new Promise(r=>setTimeout(r, 1100));
+      }
     }
+    if(ohnePos > 0) zeigeFehler('⚠️ ' + ohnePos + ' von ' + teil.length + ' in ' + datei + ' haben keine Koordinaten. Bitte lat/lng ergänzen.');
     document.getElementById('ladeFortschritt').style.width = '100%';
     setTimeout(()=>{ document.getElementById('ladeFortschritt').style.width = '0%'; }, 800);
   }catch(e){ zeigeFehler('Fehler in ' + datei + ': ' + e.message); }
@@ -169,11 +178,11 @@ function zeigeOrte(autoZoom){
     return;
   }
   const suche = document.getElementById('search').value.toLowerCase();
-  let sichtbar = 0, gesamtMitPos = 0;
+  let sichtbar = 0, gesamtMitPos = 0, ohnePos = 0;
   let punkte = [];
   alleOrte.forEach(o=>{
-    if(!o._lat) return;
     if(o.kategorie!==aktivFilter) return;
+    if(!o._lat){ ohnePos++; return; }
     gesamtMitPos++;
     const passtSuche = (o.name+" "+o.stadt+" "+o.adresse).toLowerCase().includes(suche);
     if(!passtSuche) return;
@@ -184,20 +193,26 @@ function zeigeOrte(autoZoom){
     const m = L.marker([o._lat,o._lng],{icon}).addTo(markerLayer);
     m.bindPopup(`<b>${emojis[o.kategorie]||""} ${o.name}</b><br>${o.kategorie} • ${o.stadt}<br>${o.adresse}<br>${o.zeiten||""}<br>${o.notiz||""}<br>${o.telefon?`<br><a href="tel:${o.telefon}">📞 ${o.telefon}</a>`:""}<br><a href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(o.adresse)}" target="_blank">➡️ Route starten</a>`);
   });
-  document.getElementById('countText').textContent = suche ? `${sichtbar} Treffer für "${suche}" in ${aktivFilter}` : `${sichtbar} von ${gesamtMitPos} ${aktivFilter} - alle in Deutschland`;
+  document.getElementById('countText').textContent = suche ? `${sichtbar} Treffer für "${suche}" in ${aktivFilter}` : `${sichtbar} von ${gesamtMitPos} ${aktivFilter} in Deutschland` + (ohnePos>0 ? ` (${ohnePos} ohne Koordinaten)` : '');
   if(autoZoom && punkte.length > 1){ map.fitBounds(punkte, {padding:[30,30]}); }
   else if(autoZoom && punkte.length === 1){ map.setView(punkte[0], 12); }
 }
 function zoomAufAlle(){ if(!aktivFilter){ alert('Bitte zuerst oben eine Kategorie wählen'); return; } zeigeOrte(true); }
 async function ladeOrte(){
   try{
-    const r = await fetch('orte.json');
+    const r = await fetch('orte.json?v=' + Date.now());
     if(!r.ok) throw new Error('orte.json nicht gefunden');
     const data = await r.json();
     alleOrte = data;
-    for(let o of data){ const pos = await geocode(o.adresse); if(pos){ o._lat=pos[0]; o._lng=pos[1]; } }
+    for(let o of data){
+      if(!setzePosition(o)){
+        const pos = await geocode(o.adresse);
+        if(pos){ o._lat=pos[0]; o._lng=pos[1]; }
+        await new Promise(r=>setTimeout(r, 1100));
+      }
+    }
     baueFilter();
-    document.getElementById('countText').textContent = '👆 Bitte oben eine Kategorie wählen, z.B. Wasserwacht oder Luftrettung';
+    document.getElementById('countText').textContent = '👆 Bitte oben eine Kategorie wählen';
   }catch(err){
     zeigeFehler('⚠️ FEHLER: ' + err.message);
     baueFilter();
