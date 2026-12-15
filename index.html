@@ -11,11 +11,11 @@
   header{background:#991b1b;color:white;padding:12px 16px}
   header h1{font-size:19px}
   header p{font-size:12px;opacity:.85}
+  #rettungsgasseBtn{background:white;color:#991b1b;border:none;padding:9px 14px;border-radius:999px;font-weight:800;font-size:13px;cursor:pointer;margin-top:8px;width:100%}
   #filters{display:flex;gap:6px;flex-wrap:wrap;padding:10px;background:#d1d5db}
   #filters button{background:#e5e7eb;color:#111827;border:1px solid #9ca3af;padding:8px 14px;border-radius:999px;cursor:pointer;font-size:14px;font-weight:600}
   #filters button.active{background:#111827;color:white;border-color:#111827}
   #search{margin:0 10px 10px;padding:11px;border:1px solid #9ca3af;border-radius:10px;width:calc(100% - 20px);font-size:15px;background:#e5e7eb;outline:none;color:#111827}
-  #search::placeholder{color:#6b7280}
   #map{flex:1;width:100%;background:#cbd5e1}
   #count{padding:8px 12px;font-size:13px;background:#e5e7eb;color:#374151;display:flex;justify-content:space-between}
   #fehler{background:#7f1d1d;color:white;padding:10px 12px;font-size:13px;display:none;white-space:pre-wrap}
@@ -25,12 +25,28 @@
   .notfall a{flex:1;text-align:center;background:#991b1b;color:white;padding:13px;border-radius:12px;text-decoration:none;font-weight:700;font-size:15px;box-shadow:0 4px 12px rgba(0,0,0,.3)}
   .notfall a:nth-child(2){background:#111827}
   #alleBtn{margin:0 10px 10px;background:#111827;color:white;border:none;padding:9px;border-radius:10px;font-weight:700;cursor:pointer}
+  /* Rettungsgasse Popup */
+  #rgOverlay{position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;z-index:2000;align-items:center;justify-content:center;padding:16px}
+  #rgOverlay.offen{display:flex}
+  #rgBox{background:white;border-radius:16px;max-width:520px;width:100%;max-height:90vh;overflow-y:auto;padding:18px}
+  #rgBox h2{color:#991b1b;font-size:20px;margin-bottom:6px}
+  #rgBox h3{margin-top:14px;font-size:15px}
+  #rgBox p, #rgBox li{font-size:14px;line-height:1.5;color:#374151}
+  #rgBox ul{margin:6px 0 0 18px}
+  .rgStrasse{background:#e5e7eb;border-radius:10px;padding:10px;margin:10px 0}
+  .rgSpur{display:flex;gap:6px;margin:4px 0;align-items:center}
+  .rgAuto{flex:1;text-align:center;padding:8px;border-radius:8px;font-weight:700;font-size:13px}
+  .rgLinks{background:#dbeafe}
+  .rgRechts{background:#fef3c7}
+  .rgMitte{background:#fee2e2;border:2px dashed #991b1b}
+  #rgClose{background:#991b1b;color:white;border:none;width:100%;padding:12px;border-radius:10px;font-weight:800;margin-top:14px;cursor:pointer}
 </style>
 </head>
 <body>
 <header>
   <h1>🚨 Emergency Map Deutschland</h1>
   <p>AED • Luftrettung • Seenotretter • Malteser • Johanniter • Feuerwehr • Klinik • Wasserwacht</p>
+  <button id="rettungsgasseBtn" onclick="zeigeRettungsgasse()">🚑 RETTUNGSGASSE - WAS TUN WENN DER NOTARZT HINTER DIR IST?</button>
 </header>
 <div id="fehler"></div>
 <div id="filters"></div>
@@ -44,8 +60,44 @@
   <a href="tel:116117">116 117 NOTDIENST</a>
 </div>
 
+<!-- RETTUNGSGASSE POPUP -->
+<div id="rgOverlay" onclick="if(event.target===this) schliesseRettungsgasse()">
+  <div id="rgBox">
+    <h2>🚑 Rettungsgasse - So geht's!</h2>
+    <p>Wenn du Blaulicht + Martinshorn hörst: <b>Sofort Platz machen!</b> Jede Sekunde zählt.</p>
+    <div class="rgStrasse">
+      <div class="rgSpur"><div class="rgAuto rgLinks">⬅️ LINKE SPUR<br>Ganz nach LINKS</div><div class="rgAuto rgMitte">🚑<br>RETTUNGSGASSE<br>frei halten!</div><div class="rgAuto rgRechts">RECHTE SPUR<br>Ganz nach RECHTS ➡️</div></div>
+      <p style="text-align:center;font-size:12px;margin-top:4px">⬆️ So muss es aussehen - Mitte frei!</p>
+    </div>
+    <h3>🚦 An der roten Ampel</h3>
+    <ul>
+      <li>Du darfst <b>vorsichtig über die rote Ampel</b> fahren, um Platz zu machen!</li>
+      <li>Nur so weit wie nötig, langsam, Kreuzung muss frei sein.</li>
+      <li>Du wirst dafür <b>NICHT</b> geblitzt / bestraft - § 38 StVO.</li>
+      <li>Lichthupe für den Vordermann ist okay, damit er es auch merkt.</li>
+    </ul>
+    <h3>🚗 Auf der Autobahn / Landstraße</h3>
+    <ul>
+      <li>Schon bei Stau die Gasse bilden, nicht erst wenn das Martinshorn kommt.</li>
+      <li>Links = links, alle anderen = rechts.</li>
+      <li>Standstreifen NICHT blockieren, aber auch nicht einfach drauf fahren.</li>
+      <li>Blinker setzen, ruhig bleiben, nicht panisch bremsen.</li>
+    </ul>
+    <h3>🏙️ In der Stadt</h3>
+    <ul>
+      <li>Rechts ranfahren, Blinker an.</li>
+      <li>Wenn kein Platz: vorsichtig in eine Einfahrt / auf einen Parkplatz.</li>
+      <li>Nie einfach stehen bleiben und hoffen, dass es schon geht.</li>
+    </ul>
+    <p style="margin-top:12px;background:#fef3c7;padding:10px;border-radius:8px"><b>Deine Geschichte:</b> Ein Nutzer musste auf dem Nachhauseweg dem Vordermann Lichthupe geben, damit der über Rot fährt - erst dann kam der Notarzt durch. Genau dafür ist diese Seite da. Danke, dass du Platz gemacht hast! ❤️</p>
+    <button id="rgClose" onclick="schliesseRettungsgasse()">Verstanden - Ich mache Platz!</button>
+  </div>
+</div>
+
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
+function zeigeRettungsgasse(){ document.getElementById('rgOverlay').classList.add('offen'); }
+function schliesseRettungsgasse(){ document.getElementById('rgOverlay').classList.remove('offen'); }
 const map = L.map('map').setView([51.1657, 10.4515], 6);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19, attribution:'© OpenStreetMap'}).addTo(map);
 const farben = {"AED":"#dc2626","Luftrettung":"#7c3aed","Seenotretter":"#0369a1","Malteser":"#ea580c","Johanniter":"#16a34a","Feuerwehr":"#b91c1c","Polizei":"#1e40af","Klinik":"#db2777","DRK":"#e11d48","ASB":"#f59e0b","THW":"#0f766e","Apotheke":"#059669","Wasserwacht":"#0891b2"};
@@ -54,23 +106,7 @@ let alleOrte = [];
 let markerLayer = L.layerGroup().addTo(map);
 let aktivFilter = null;
 let geladeneDateien = new Set();
-
-const dateiProKategorie = {
-  "Seenotretter": "seenotretter.json",
-  "Wasserwacht": "wasserwacht.json",
-  "Luftrettung": "luftrettung.json",
-  "Malteser": "malteser.json",
-  "Johanniter": "johanniter.json",
-  "Feuerwehr": "feuerwehr.json",
-  "AED": "aed.json",
-  "Polizei": "polizei.json",
-  "Klinik": "klinik.json",
-  "DRK": "drk.json",
-  "ASB": "asb.json",
-  "THW": "thw.json",
-  "Apotheke": "apotheke.json"
-};
-
+const dateiProKategorie = {"Seenotretter":"seenotretter.json","Wasserwacht":"wasserwacht.json","Luftrettung":"luftrettung.json","Malteser":"malteser.json","Johanniter":"johanniter.json","Feuerwehr":"feuerwehr.json","AED":"aed.json","Polizei":"polizei.json","Klinik":"klinik.json","DRK":"drk.json","ASB":"asb.json","THW":"thw.json","Apotheke":"apotheke.json"};
 function zeigeFehler(text){ const el=document.getElementById('fehler'); el.style.display='block'; el.textContent=text; }
 let cache = {};
 try{ cache = JSON.parse(localStorage.getItem('emergency_geocache') || '{}'); }catch(e){ cache = {}; }
@@ -84,7 +120,6 @@ async function geocode(adresse){
   }catch(e){}
   return null;
 }
-
 async function ladeDatei(datei){
   if(geladeneDateien.has(datei)) return;
   geladeneDateien.add(datei);
@@ -107,12 +142,9 @@ async function ladeDatei(datei){
     }
     document.getElementById('ladeFortschritt').style.width = '100%';
     setTimeout(()=>{ document.getElementById('ladeFortschritt').style.width = '0%'; }, 800);
-  }catch(e){
-    zeigeFehler('Fehler in ' + datei + ': ' + e.message + '\nDatei auf https://jsonlint.com prüfen');
-  }
+  }catch(e){ zeigeFehler('Fehler in ' + datei + ': ' + e.message); }
   zeigeOrte(true);
 }
-
 function baueFilter(){
   const box = document.getElementById('filters');
   box.innerHTML = '';
@@ -126,15 +158,12 @@ function baueFilter(){
       aktivFilter=k;
       document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('active'));
       b.classList.add('active');
-      if(dateiProKategorie[k]){
-        await ladeDatei(dateiProKategorie[k]);
-      }
+      if(dateiProKategorie[k]){ await ladeDatei(dateiProKategorie[k]); }
       zeigeOrte(true);
     };
     box.appendChild(b);
   });
 }
-
 function zeigeOrte(autoZoom){
   markerLayer.clearLayers();
   if(!aktivFilter){
@@ -158,35 +187,21 @@ function zeigeOrte(autoZoom){
     m.bindPopup(`<b>${emojis[o.kategorie]||""} ${o.name}</b><br>${o.kategorie} • ${o.stadt}<br>${o.adresse}<br>${o.zeiten||""}<br>${o.notiz||""}<br>${o.telefon?`<br><a href="tel:${o.telefon}">📞 ${o.telefon}</a>`:""}<br><a href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(o.adresse)}" target="_blank">➡️ Route starten</a>`);
   });
   document.getElementById('countText').textContent = suche ? `${sichtbar} Treffer für "${suche}" in ${aktivFilter}` : `${sichtbar} von ${gesamtMitPos} ${aktivFilter} - alle in Deutschland`;
-  if(autoZoom && punkte.length > 1){
-    map.fitBounds(punkte, {padding:[30,30]});
-  } else if(autoZoom && punkte.length === 1){
-    map.setView(punkte[0], 12);
-  }
+  if(autoZoom && punkte.length > 1){ map.fitBounds(punkte, {padding:[30,30]}); }
+  else if(autoZoom && punkte.length === 1){ map.setView(punkte[0], 12); }
 }
-
-function zoomAufAlle(){
-  if(!aktivFilter){
-    alert('Bitte zuerst oben eine Kategorie wählen');
-    return;
-  }
-  zeigeOrte(true);
-}
-
+function zoomAufAlle(){ if(!aktivFilter){ alert('Bitte zuerst oben eine Kategorie wählen'); return; } zeigeOrte(true); }
 async function ladeOrte(){
   try{
     const r = await fetch('orte.json');
     if(!r.ok) throw new Error('orte.json nicht gefunden');
     const data = await r.json();
     alleOrte = data;
-    for(let o of data){
-      const pos = await geocode(o.adresse);
-      if(pos){ o._lat=pos[0]; o._lng=pos[1]; }
-    }
+    for(let o of data){ const pos = await geocode(o.adresse); if(pos){ o._lat=pos[0]; o._lng=pos[1]; } }
     baueFilter();
     document.getElementById('countText').textContent = '👆 Bitte oben eine Kategorie wählen, z.B. Wasserwacht oder Luftrettung';
   }catch(err){
-    zeigeFehler('⚠️ FEHLER: ' + err.message + '\n\n1. index.html + alle .json müssen im GLEICHEN Ordner liegen\n2. Nicht per Doppelklick öffnen - über Github Pages öffnen\n3. orte.json prüfen auf https://jsonlint.com');
+    zeigeFehler('⚠️ FEHLER: ' + err.message);
     baueFilter();
     document.getElementById('countText').textContent = 'Keine Basis-Datei geladen - aber Filter funktionieren trotzdem';
   }
