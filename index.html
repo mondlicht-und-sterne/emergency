@@ -29,7 +29,7 @@
 <body>
 <header>
   <h1>🚨 Emergency Map Deutschland</h1>
-  <p>AED • Luftrettung • Seenotretter • Malteser • Johanniter • Feuerwehr • Klinik</p>
+  <p>AED • Luftrettung • Seenotretter • Malteser • Johanniter • Feuerwehr • Klinik • Wasserwacht</p>
 </header>
 <div id="fehler"></div>
 <div id="filters"></div>
@@ -46,8 +46,8 @@
 <script>
 const map = L.map('map').setView([51.1657, 10.4515], 6);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19, attribution:'© OpenStreetMap'}).addTo(map);
-const farben = {"AED":"#dc2626","Luftrettung":"#7c3aed","Seenotretter":"#0369a1","Malteser":"#ea580c","Johanniter":"#16a34a","Feuerwehr":"#b91c1c","Polizei":"#1e40af","Klinik":"#db2777","DRK":"#e11d48","ASB":"#f59e0b","THW":"#0f766e","Apotheke":"#059669"};
-const emojis = {"AED":"❤️","Luftrettung":"🚁","Seenotretter":"🛟","Malteser":"⛑️","Johanniter":"➕","Feuerwehr":"🚒","Polizei":"🚓","Klinik":"🏥","DRK":"🩸","ASB":"🟡","THW":"🔵","Apotheke":"💊"};
+const farben = {"AED":"#dc2626","Luftrettung":"#7c3aed","Seenotretter":"#0369a1","Malteser":"#ea580c","Johanniter":"#16a34a","Feuerwehr":"#b91c1c","Polizei":"#1e40af","Klinik":"#db2777","DRK":"#e11d48","ASB":"#f59e0b","THW":"#0f766e","Apotheke":"#059669","Wasserwacht":"#0891b2"};
+const emojis = {"AED":"❤️","Luftrettung":"🚁","Seenotretter":"🛟","Malteser":"⛑️","Johanniter":"➕","Feuerwehr":"🚒","Polizei":"🚓","Klinik":"🏥","DRK":"🩸","ASB":"🟡","THW":"🔵","Apotheke":"💊","Wasserwacht":"🏊"};
 let alleOrte = [];
 let markerLayer = L.layerGroup().addTo(map);
 let aktivFilter = "Alle";
@@ -67,7 +67,7 @@ async function geocode(adresse){
 function baueFilter(){
   const box = document.getElementById('filters');
   box.innerHTML = '';
-  const alleKats = ["Alle","AED","Luftrettung","Seenotretter","Malteser","Johanniter","Feuerwehr","Polizei","Klinik","DRK","ASB","THW","Apotheke"];
+  const alleKats = ["Alle","AED","Luftrettung","Seenotretter","Malteser","Johanniter","Feuerwehr","Polizei","Klinik","DRK","ASB","THW","Apotheke","Wasserwacht"];
   const vorhandene = new Set(alleOrte.map(o=>o.kategorie));
   alleKats.forEach(k=>{
     if(k!=="Alle" && alleOrte.length>0 && !vorhandene.has(k)) return;
