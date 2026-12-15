@@ -7,52 +7,31 @@
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
   *{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,sans-serif}
-  body{display:flex;flex-direction:column;height:100vh;background:#0f172a;color:#e2e8f0}
-  header{background:#0f172a;color:white;padding:12px 16px;border-bottom:1px solid #1e293b;display:flex;justify-content:space-between;align-items:center}
+  body{display:flex;flex-direction:column;height:100vh;background:#d1d5db;color:#111827}
+  header{background:#991b1b;color:white;padding:12px 16px}
   header h1{font-size:19px}
-  header h1 span{color:#ef4444}
-  header p{font-size:12px;opacity:.6;color:#94a3b8}
-  #modeBtn{background:#1e293b;color:#e2e8f0;border:1px solid #334155;padding:7px 11px;border-radius:999px;cursor:pointer;font-size:18px}
-  #filters{display:flex;gap:6px;flex-wrap:wrap;padding:10px;background:#0f172a}
-  #filters button{border:1px solid #334155;background:#1e293b;color:#cbd5e1;padding:7px 12px;border-radius:999px;cursor:pointer;font-size:13px}
-  #filters button.active{background:#ef4444;color:white;border-color:#ef4444}
-  #search{margin:0 10px 10px;padding:11px;border:1px solid #334155;border-radius:10px;width:calc(100% - 20px);font-size:15px;background:#1e293b;color:white;outline:none}
-  #search::placeholder{color:#64748b}
-  #map{flex:1;width:100%;background:#0f172a}
-  #count{padding:8px 12px;font-size:13px;background:#0f172a;color:#94a3b8;display:flex;justify-content:space-between}
-  #ladebalken{height:3px;background:#1e293b}
-  #ladebalken div{height:100%;background:#ef4444;width:0%;transition:width .3s}
+  header p{font-size:12px;opacity:.85}
+  #filters{display:flex;gap:6px;flex-wrap:wrap;padding:10px;background:#d1d5db}
+  #filters button{background:#e5e7eb;color:#111827;border:1px solid #9ca3af;padding:8px 14px;border-radius:999px;cursor:pointer;font-size:14px;font-weight:600}
+  #filters button.active{background:#111827;color:white;border-color:#111827}
+  #search{margin:0 10px 10px;padding:11px;border:1px solid #9ca3af;border-radius:10px;width:calc(100% - 20px);font-size:15px;background:#e5e7eb;outline:none;color:#111827}
+  #search::placeholder{color:#6b7280}
+  #map{flex:1;width:100%;background:#cbd5e1}
+  #count{padding:8px 12px;font-size:13px;background:#e5e7eb;color:#374151;display:flex;justify-content:space-between}
+  #fehler{background:#7f1d1d;color:white;padding:10px 12px;font-size:13px;display:none;white-space:pre-wrap}
+  #ladebalken{height:3px;background:#9ca3af}
+  #ladebalken div{height:100%;background:#991b1b;width:0%;transition:width .3s}
   .notfall{position:fixed;bottom:12px;left:12px;right:12px;display:flex;gap:8px;z-index:999}
-  .notfall a{flex:1;text-align:center;background:#dc2626;color:white;padding:13px;border-radius:12px;text-decoration:none;font-weight:700;font-size:15px;box-shadow:0 4px 12px rgba(0,0,0,.5)}
-  .notfall a:nth-child(2){background:#1e293b;border:1px solid #334155}
-  .leaflet-popup-content-wrapper{background:#1e293b;color:#e2e8f0;border-radius:12px}
-  .leaflet-popup-content{color:#e2e8f0}
-  .leaflet-popup-content a{color:#60a5fa}
-  .leaflet-popup-tip{background:#1e293b}
-  /* OSM-Karte dunkel machen - nur Filter, keine andere Karte, kein API-Key */
-  .leaflet-tile{filter:invert(90%) hue-rotate(180deg) brightness(0.9) contrast(0.9)}
-  /* Hell-Modus */
-  body.hell{background:#f3f4f6;color:#111827}
-  body.hell header{background:white;color:#111827;border-bottom:1px solid #e5e7eb}
-  body.hell header p{color:#6b7280}
-  body.hell #filters{background:#f3f4f6}
-  body.hell #filters button{background:white;color:#111827;border-color:#d1d5db}
-  body.hell #filters button.active{background:#111827;color:white}
-  body.hell #search{background:white;color:#111827;border-color:#d1d5db}
-  body.hell #count{background:white;color:#6b7280}
-  body.hell #modeBtn{background:#e5e7eb;color:#111827;border-color:#d1d5db}
-  body.hell .notfall a:nth-child(2){background:#111827;border-color:#111827}
-  body.hell .leaflet-tile{filter:none}
+  .notfall a{flex:1;text-align:center;background:#991b1b;color:white;padding:13px;border-radius:12px;text-decoration:none;font-weight:700;font-size:15px;box-shadow:0 4px 12px rgba(0,0,0,.3)}
+  .notfall a:nth-child(2){background:#111827}
 </style>
 </head>
 <body>
 <header>
-  <div>
-    <h1><span>🚨</span> Emergency Map Deutschland</h1>
-    <p>AED • Luftrettung • Seenotretter • Malteser • Johanniter • Feuerwehr • Klinik</p>
-  </div>
-  <button id="modeBtn" onclick="document.body.classList.toggle('hell'); document.getElementById('modeBtn').textContent = document.body.classList.contains('hell') ? '🌙' : '☀️'">☀️</button>
+  <h1>🚨 Emergency Map Deutschland</h1>
+  <p>AED • Luftrettung • Seenotretter • Malteser • Johanniter • Feuerwehr • Klinik</p>
 </header>
+<div id="fehler"></div>
 <div id="filters"></div>
 <input id="search" placeholder="🔍 Ort oder Stadt suchen... z.B. Dresden, Warnemünde">
 <div id="count"><span id="countText">Lade...</span><span id="cacheInfo"></span></div>
@@ -67,33 +46,44 @@
 <script>
 const map = L.map('map').setView([51.1657, 10.4515], 6);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19, attribution:'© OpenStreetMap'}).addTo(map);
-
 const farben = {"AED":"#dc2626","Luftrettung":"#7c3aed","Seenotretter":"#0369a1","Malteser":"#ea580c","Johanniter":"#16a34a","Feuerwehr":"#b91c1c","Polizei":"#1e40af","Klinik":"#db2777","DRK":"#e11d48","ASB":"#f59e0b","THW":"#0f766e","Apotheke":"#059669"};
 const emojis = {"AED":"❤️","Luftrettung":"🚁","Seenotretter":"🛟","Malteser":"⛑️","Johanniter":"➕","Feuerwehr":"🚒","Polizei":"🚓","Klinik":"🏥","DRK":"🩸","ASB":"🟡","THW":"🔵","Apotheke":"💊"};
-
 let alleOrte = [];
 let markerLayer = L.layerGroup().addTo(map);
 let aktivFilter = "Alle";
-
+function zeigeFehler(text){ const el=document.getElementById('fehler'); el.style.display='block'; el.textContent=text; }
 let cache = {};
 try{ cache = JSON.parse(localStorage.getItem('emergency_geocache') || '{}'); }catch(e){ cache = {}; }
-function cacheSpeichern(){ localStorage.setItem('emergency_geocache', JSON.stringify(cache)); }
-
+function cacheSpeichern(){ try{ localStorage.setItem('emergency_geocache', JSON.stringify(cache)); }catch(e){} }
 async function geocode(adresse){
   if(cache[adresse]) return cache[adresse];
   try{
     const r = await fetch(`https://nominatim.openstreetmap.org/search?format=json&q=${encodeURIComponent(adresse)}&limit=1`);
     const d = await r.json();
-    if(d[0]){
-      const pos = [parseFloat(d[0].lat), parseFloat(d[0].lon)];
-      cache[adresse] = pos;
-      cacheSpeichern();
-      return pos;
-    }
+    if(d[0]){ const pos=[parseFloat(d[0].lat),parseFloat(d[0].lon)]; cache[adresse]=pos; cacheSpeichern(); return pos; }
   }catch(e){}
   return null;
 }
-
+function baueFilter(){
+  const box = document.getElementById('filters');
+  box.innerHTML = '';
+  const alleKats = ["Alle","AED","Luftrettung","Seenotretter","Malteser","Johanniter","Feuerwehr","Polizei","Klinik","DRK","ASB","THW","Apotheke"];
+  const vorhandene = new Set(alleOrte.map(o=>o.kategorie));
+  alleKats.forEach(k=>{
+    if(k!=="Alle" && alleOrte.length>0 && !vorhandene.has(k)) return;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = (k==="Alle" ? "Alle" : (emojis[k]||"")+" "+k);
+    if(k==="Alle") b.classList.add('active');
+    b.onclick = ()=>{
+      aktivFilter=k;
+      document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('active'));
+      b.classList.add('active');
+      zeigeOrte();
+    };
+    box.appendChild(b);
+  });
+}
 function zeigeOrte(){
   markerLayer.clearLayers();
   const bounds = map.getBounds();
@@ -115,36 +105,34 @@ function zeigeOrte(){
   document.getElementById('countText').textContent = suche ? `${sichtbar} Treffer für "${suche}"` : `${sichtbar} Orte in diesem Kartenausschnitt • ${gesamtMitPos} geladen`;
 }
 map.on('moveend', zeigeOrte);
-
-fetch('orte.json').then(r=>r.json()).then(async data=>{
-  alleOrte = data;
-  const kats = ["Alle", ...new Set(data.map(o=>o.kategorie))];
-  const box = document.getElementById('filters');
-  kats.forEach(k=>{
-    const b = document.createElement('button');
-    b.textContent = (k==="Alle" ? "Alle" : (emojis[k]||"")+" "+k);
-    if(k==="Alle") b.classList.add('active');
-    b.onclick = ()=>{
-      aktivFilter=k;
-      document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('active'));
-      b.classList.add('active');
-      zeigeOrte();
-    };
-    box.appendChild(b);
-  });
-  let geladen = 0;
-  const zuLaden = data.filter(o => !cache[o.adresse]);
-  document.getElementById('cacheInfo').textContent = zuLaden.length===0 ? "⚡ Alles aus Cache" : `${data.length - zuLaden.length} aus Cache, ${zuLaden.length} neu...`;
-  for(let o of data){
-    const pos = await geocode(o.adresse);
-    if(pos){ o._lat=pos[0]; o._lng=pos[1]; }
-    geladen++;
-    document.getElementById('ladeFortschritt').style.width = Math.round(geladen/data.length*100) + "%";
-    if(geladen % 5 === 0 || geladen === data.length) zeigeOrte();
-    if(!cache[o.adresse]) await new Promise(r=>setTimeout(r, 200));
+baueFilter();
+async function ladeOrte(){
+  try{
+    const r = await fetch('orte.json');
+    if(!r.ok) throw new Error('orte.json nicht gefunden (Fehler ' + r.status + ')');
+    const data = await r.json();
+    if(!Array.isArray(data)) throw new Error('orte.json ist kein Array');
+    if(data.length===0) throw new Error('orte.json ist leer');
+    alleOrte = data;
+    baueFilter();
+    let geladen = 0;
+    const zuLaden = data.filter(o => !cache[o.adresse]);
+    document.getElementById('cacheInfo').textContent = zuLaden.length===0 ? "⚡ Alles aus Cache" : `${data.length - zuLaden.length} aus Cache, ${zuLaden.length} neu...`;
+    for(let o of data){
+      const pos = await geocode(o.adresse);
+      if(pos){ o._lat=pos[0]; o._lng=pos[1]; }
+      geladen++;
+      document.getElementById('ladeFortschritt').style.width = Math.round(geladen/data.length*100) + "%";
+      if(geladen % 5 === 0 || geladen === data.length) zeigeOrte();
+      if(!cache[o.adresse]) await new Promise(r=>setTimeout(r, 200));
+    }
+    zeigeOrte();
+  }catch(err){
+    zeigeFehler('⚠️ FEHLER: ' + err.message + '\n\n1. index.html + orte.json müssen im GLEICHEN Ordner liegen\n2. Nicht per Doppelklick öffnen - über Github Pages oder Live Server öffnen\n3. orte.json prüfen auf https://jsonlint.com');
+    document.getElementById('countText').textContent = 'Keine Orte geladen - siehe rote Fehlermeldung oben';
   }
-  zeigeOrte();
-});
+}
+ladeOrte();
 document.getElementById('search').addEventListener('input', zeigeOrte);
 </script>
 </body>
