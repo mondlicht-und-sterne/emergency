@@ -24,6 +24,7 @@
   .notfall{position:fixed;bottom:12px;left:12px;right:12px;display:flex;gap:8px;z-index:999}
   .notfall a{flex:1;text-align:center;background:#991b1b;color:white;padding:13px;border-radius:12px;text-decoration:none;font-weight:700;font-size:15px;box-shadow:0 4px 12px rgba(0,0,0,.3)}
   .notfall a:nth-child(2){background:#111827}
+  #alleBtn{margin:0 10px 10px;background:#111827;color:white;border:none;padding:9px;border-radius:10px;font-weight:700;cursor:pointer}
 </style>
 </head>
 <body>
@@ -34,6 +35,7 @@
 <div id="fehler"></div>
 <div id="filters"></div>
 <input id="search" placeholder="🔍 Ort oder Stadt suchen... z.B. Dresden, Warnemünde">
+<button id="alleBtn" onclick="zoomAufAlle()">🔍 Alle von dieser Kategorie anzeigen</button>
 <div id="count"><span id="countText">Lade...</span><span id="cacheInfo"></span></div>
 <div id="ladebalken"><div id="ladeFortschritt"></div></div>
 <div id="map"></div>
@@ -100,7 +102,7 @@ async function ladeDatei(datei){
       if(pos){ o._lat=pos[0]; o._lng=pos[1]; }
       geladen++;
       document.getElementById('ladeFortschritt').style.width = Math.round(geladen/teil.length*100) + "%";
-      if(geladen % 5 === 0) zeigeOrte();
+      if(geladen % 5 === 0) zeigeOrte(false);
       if(!cache[o.adresse]) await new Promise(r=>setTimeout(r, 200));
     }
     document.getElementById('ladeFortschritt').style.width = '100%';
@@ -108,7 +110,7 @@ async function ladeDatei(datei){
   }catch(e){
     zeigeFehler('Fehler in ' + datei + ': ' + e.message + '\nDatei auf https://jsonlint.com prüfen');
   }
-  zeigeOrte();
+  zeigeOrte(true);
 }
 
 function baueFilter(){
@@ -127,37 +129,49 @@ function baueFilter(){
       if(dateiProKategorie[k]){
         await ladeDatei(dateiProKategorie[k]);
       }
-      zeigeOrte();
+      zeigeOrte(true);
     };
     box.appendChild(b);
   });
 }
 
-function zeigeOrte(){
+function zeigeOrte(autoZoom){
   markerLayer.clearLayers();
   if(!aktivFilter){
     document.getElementById('countText').textContent = '👆 Bitte oben eine Kategorie wählen, z.B. Wasserwacht oder Luftrettung';
     return;
   }
-  const bounds = map.getBounds();
   const suche = document.getElementById('search').value.toLowerCase();
   let sichtbar = 0, gesamtMitPos = 0;
+  let punkte = [];
   alleOrte.forEach(o=>{
     if(!o._lat) return;
     if(o.kategorie!==aktivFilter) return;
     gesamtMitPos++;
     const passtSuche = (o.name+" "+o.stadt+" "+o.adresse).toLowerCase().includes(suche);
     if(!passtSuche) return;
-    if(!suche && !bounds.contains([o._lat, o._lng])) return;
     sichtbar++;
+    punkte.push([o._lat, o._lng]);
     const farbe = farben[o.kategorie] || "#111827";
     const icon = L.divIcon({className:'', html:`<div style="background:${farbe};color:white;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;border:2px solid white;box-shadow:0 2px 8px rgba(0,0,0,.4)">${emojis[o.kategorie]||"📍"}</div>`, iconSize:[32,32]});
     const m = L.marker([o._lat,o._lng],{icon}).addTo(markerLayer);
     m.bindPopup(`<b>${emojis[o.kategorie]||""} ${o.name}</b><br>${o.kategorie} • ${o.stadt}<br>${o.adresse}<br>${o.zeiten||""}<br>${o.notiz||""}<br>${o.telefon?`<br><a href="tel:${o.telefon}">📞 ${o.telefon}</a>`:""}<br><a href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(o.adresse)}" target="_blank">➡️ Route starten</a>`);
   });
-  document.getElementById('countText').textContent = suche ? `${sichtbar} Treffer für "${suche}" in ${aktivFilter}` : `${sichtbar} ${aktivFilter} in diesem Kartenausschnitt • ${gesamtMitPos} geladen`;
+  document.getElementById('countText').textContent = suche ? `${sichtbar} Treffer für "${suche}" in ${aktivFilter}` : `${sichtbar} von ${gesamtMitPos} ${aktivFilter} - alle in Deutschland`;
+  if(autoZoom && punkte.length > 1){
+    map.fitBounds(punkte, {padding:[30,30]});
+  } else if(autoZoom && punkte.length === 1){
+    map.setView(punkte[0], 12);
+  }
 }
-map.on('moveend', zeigeOrte);
+
+function zoomAufAlle(){
+  if(!aktivFilter){
+    alert('Bitte zuerst oben eine Kategorie wählen');
+    return;
+  }
+  zeigeOrte(true);
+}
 
 async function ladeOrte(){
   try{
@@ -178,7 +192,7 @@ async function ladeOrte(){
   }
 }
 ladeOrte();
-document.getElementById('search').addEventListener('input', zeigeOrte);
+document.getElementById('search').addEventListener('input', ()=>zeigeOrte(false));
 </script>
 </body>
 </html>
