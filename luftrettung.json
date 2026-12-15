@@ -1,0 +1,803 @@
+[
+  {
+    "name": "Christoph 1 - München",
+    "kategorie": "Luftrettung",
+    "adresse": "Marchioninistraße 15, 81377 München",
+    "stadt": "München",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Klinikum Großhadern"
+  },
+  {
+    "name": "Christoph 2 - Frankfurt",
+    "kategorie": "Luftrettung",
+    "adresse": "Theodor-Stern-Kai 7, 60596 Frankfurt",
+    "stadt": "Frankfurt",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "BG Unfallklinik Frankfurt"
+  },
+  {
+    "name": "Christoph 3 - Köln",
+    "kategorie": "Luftrettung",
+    "adresse": "Kerpener Straße 62, 50937 Köln",
+    "stadt": "Köln",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Uniklinik Köln"
+  },
+  {
+    "name": "Christoph 4 - Hannover",
+    "kategorie": "Luftrettung",
+    "adresse": "Carl-Neuberg-Straße 1, 30625 Hannover",
+    "stadt": "Hannover",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "Johanniter - MHH Hannover"
+  },
+  {
+    "name": "Christoph 5 - Ludwigshafen",
+    "kategorie": "Luftrettung",
+    "adresse": "Bremserstraße 79, 67063 Ludwigshafen",
+    "stadt": "Ludwigshafen",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - BG Klinik"
+  },
+  {
+    "name": "Christoph 6 - Bremen",
+    "kategorie": "Luftrettung",
+    "adresse": "Flughafenallee 20, 28199 Bremen",
+    "stadt": "Bremen",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Flughafen Bremen"
+  },
+  {
+    "name": "Christoph 7 - Kassel",
+    "kategorie": "Luftrettung",
+    "adresse": "Mönchebergstraße 41, 34125 Kassel",
+    "stadt": "Kassel",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Klinikum Kassel"
+  },
+  {
+    "name": "Christoph 8 - Lünen",
+    "kategorie": "Luftrettung",
+    "adresse": "Am Schützenplatz 1, 44532 Lünen",
+    "stadt": "Lünen",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF"
+  },
+  {
+    "name": "Christoph 9 - Duisburg",
+    "kategorie": "Luftrettung",
+    "adresse": "Zu den Rehwiesen 9, 47055 Duisburg",
+    "stadt": "Duisburg",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - BG Klinikum Duisburg"
+  },
+  {
+    "name": "Christoph 10 - Wittlich",
+    "kategorie": "Luftrettung",
+    "adresse": "Kokelbergstraße 5, 54516 Wittlich",
+    "stadt": "Wittlich",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Verbundkrankenhaus"
+  },
+  {
+    "name": "Christoph 11 - Villingen-Schwenningen",
+    "kategorie": "Luftrettung",
+    "adresse": "Vöhrenbacher Straße 23, 78050 Villingen",
+    "stadt": "Villingen",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Schwarzwald-Baar Klinikum"
+  },
+  {
+    "name": "Christoph 12 - Siblin / Schnaittach",
+    "kategorie": "Luftrettung",
+    "adresse": "Flugplatz Siblin, 91220 Schnaittach",
+    "stadt": "Schnaittach",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Nürnberg / Franken"
+  },
+  {
+    "name": "Christoph 13 - Bielefeld",
+    "kategorie": "Luftrettung",
+    "adresse": "Teutoburger Straße 50, 33604 Bielefeld",
+    "stadt": "Bielefeld",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Ev. Klinikum Bethel"
+  },
+  {
+    "name": "Christoph 14 - Traunstein",
+    "kategorie": "Luftrettung",
+    "adresse": "Cuno-Niggl-Straße 3, 83278 Traunstein",
+    "stadt": "Traunstein",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Alpen / Chiemgau"
+  },
+  {
+    "name": "Christoph 15 - Straubing",
+    "kategorie": "Luftrettung",
+    "adresse": "St.-Elisabeth-Straße 23, 94315 Straubing",
+    "stadt": "Straubing",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Klinikum St. Elisabeth"
+  },
+  {
+    "name": "Christoph 16 - Homburg / Saar",
+    "kategorie": "Luftrettung",
+    "adresse": "Kirrberger Straße 100, 66421 Homburg",
+    "stadt": "Homburg",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Uniklinik Homburg"
+  },
+  {
+    "name": "Christoph 17 - Kempten",
+    "kategorie": "Luftrettung",
+    "adresse": "Robert-Weixler-Straße 50, 87439 Kempten",
+    "stadt": "Kempten",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Allgäu"
+  },
+  {
+    "name": "Christoph 18 - Ochsenfurt",
+    "kategorie": "Luftrettung",
+    "adresse": "Mainaustraße 100, 97199 Ochsenfurt",
+    "stadt": "Ochsenfurt",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Main-Klinik / Würzburg"
+  },
+  {
+    "name": "Christoph 19 - Uelzen",
+    "kategorie": "Luftrettung",
+    "adresse": "Hagenskamp 34, 29525 Uelzen",
+    "stadt": "Uelzen",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Helios Klinikum Uelzen"
+  },
+  {
+    "name": "Christoph 20 - Bayreuth",
+    "kategorie": "Luftrettung",
+    "adresse": "Preuschwitzer Straße 101, 95445 Bayreuth",
+    "stadt": "Bayreuth",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Klinikum Bayreuth"
+  },
+  {
+    "name": "Christoph 22 - Ulm",
+    "kategorie": "Luftrettung",
+    "adresse": "Albert-Einstein-Allee 23, 89081 Ulm",
+    "stadt": "Ulm",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Uniklinik Ulm"
+  },
+  {
+    "name": "Christoph 23 - Koblenz",
+    "kategorie": "Luftrettung",
+    "adresse": "Rudolf-Virchow-Straße 7, 56073 Koblenz",
+    "stadt": "Koblenz",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Bundeswehrzentralkrankenhaus"
+  },
+  {
+    "name": "Christoph 25 - Siegen",
+    "kategorie": "Luftrettung",
+    "adresse": "Weidenauer Straße 76, 57076 Siegen",
+    "stadt": "Siegen",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Diakonie Klinikum Jung-Stilling"
+  },
+  {
+    "name": "Christoph 26 - Sanderbusch",
+    "kategorie": "Luftrettung",
+    "adresse": "Am Gut Sanderbusch 1, 26452 Sande",
+    "stadt": "Sande",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Nordwest-Krankenhaus Sanderbusch"
+  },
+  {
+    "name": "Christoph 27 - Berlin Charité",
+    "kategorie": "Luftrettung",
+    "adresse": "Augustenburger Platz 1, 13353 Berlin",
+    "stadt": "Berlin",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Charité Campus Virchow"
+  },
+  {
+    "name": "Christoph 29 - Hamburg Boberg",
+    "kategorie": "Luftrettung",
+    "adresse": "Köpenicker Straße 48, 22111 Hamburg",
+    "stadt": "Hamburg",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - BG Klinikum Hamburg Boberg"
+  },
+  {
+    "name": "Christoph 30 - Wolfenbüttel",
+    "kategorie": "Luftrettung",
+    "adresse": "Alter Weg 38, 38302 Wolfenbüttel",
+    "stadt": "Wolfenbüttel",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Klinikum Wolfenbüttel"
+  },
+  {
+    "name": "Christoph 31 - Berlin UKB",
+    "kategorie": "Luftrettung",
+    "adresse": "Warener Straße 7, 12683 Berlin",
+    "stadt": "Berlin",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Unfallkrankenhaus Berlin"
+  },
+  {
+    "name": "Christoph 32 - Ingolstadt",
+    "kategorie": "Luftrettung",
+    "adresse": "Krumenauerstraße 25, 85049 Ingolstadt",
+    "stadt": "Ingolstadt",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Klinikum Ingolstadt"
+  },
+  {
+    "name": "Christoph 33 - Senftenberg",
+    "kategorie": "Luftrettung",
+    "adresse": "Maria-Grollmuß-Straße 10, 01968 Senftenberg",
+    "stadt": "Senftenberg",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Lausitz"
+  },
+  {
+    "name": "Christoph 35 - Brandenburg",
+    "kategorie": "Luftrettung",
+    "adresse": "Hochstraße 29, 14770 Brandenburg",
+    "stadt": "Brandenburg",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Klinikum Brandenburg"
+  },
+  {
+    "name": "Christoph 36 - Magdeburg",
+    "kategorie": "Luftrettung",
+    "adresse": "Leipziger Straße 44, 39120 Magdeburg",
+    "stadt": "Magdeburg",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Uniklinik Magdeburg"
+  },
+  {
+    "name": "Christoph 37 - Nordhausen",
+    "kategorie": "Luftrettung",
+    "adresse": "Dr.-Robert-Koch-Straße 39, 99734 Nordhausen",
+    "stadt": "Nordhausen",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Südharz Klinikum"
+  },
+  {
+    "name": "Christoph 38 - Dresden",
+    "kategorie": "Luftrettung",
+    "adresse": "Fetscherstraße 74, 01307 Dresden",
+    "stadt": "Dresden",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Uniklinik Dresden"
+  },
+  {
+    "name": "Christoph 39 - Perleberg",
+    "kategorie": "Luftrettung",
+    "adresse": "Dobberziner Straße 112, 19348 Perleberg",
+    "stadt": "Perleberg",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Kreiskrankenhaus Prignitz"
+  },
+  {
+    "name": "Christoph 40 - Augsburg",
+    "kategorie": "Luftrettung",
+    "adresse": "Stenglinstraße 2, 86156 Augsburg",
+    "stadt": "Augsburg",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Uniklinik Augsburg"
+  },
+  {
+    "name": "Christoph 41 - Leonberg",
+    "kategorie": "Luftrettung",
+    "adresse": "Rutesheimer Straße 50, 71229 Leonberg",
+    "stadt": "Leonberg",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Krankenhaus Leonberg / Stuttgart"
+  },
+  {
+    "name": "Christoph 42 - Radevormwald",
+    "kategorie": "Luftrettung",
+    "adresse": "Heide 1, 42477 Radevormwald",
+    "stadt": "Radevormwald",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Bergisches Land"
+  },
+  {
+    "name": "Christoph 43 - Karlsruhe",
+    "kategorie": "Luftrettung",
+    "adresse": "Moltkestraße 90, 76133 Karlsruhe",
+    "stadt": "Karlsruhe",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Städtisches Klinikum Karlsruhe"
+  },
+  {
+    "name": "Christoph 44 - Göttingen",
+    "kategorie": "Luftrettung",
+    "adresse": "Robert-Koch-Straße 40, 37075 Göttingen",
+    "stadt": "Göttingen",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "Johanniter - Uniklinik Göttingen"
+  },
+  {
+    "name": "Christoph 45 - Friedrichshafen",
+    "kategorie": "Luftrettung",
+    "adresse": "Röntgenstraße 2, 88048 Friedrichshafen",
+    "stadt": "Friedrichshafen",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Bodensee"
+  },
+  {
+    "name": "Christoph 46 - Zwickau",
+    "kategorie": "Luftrettung",
+    "adresse": "Karl-Keil-Straße 35, 08060 Zwickau",
+    "stadt": "Zwickau",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Heinrich-Braun-Klinikum"
+  },
+  {
+    "name": "Christoph 47 - Paderborn",
+    "kategorie": "Luftrettung",
+    "adresse": "Am Busdorf 2, 33098 Paderborn",
+    "stadt": "Paderborn",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Brüderkrankenhaus St. Josef"
+  },
+  {
+    "name": "Christoph 48 - Neustrelitz",
+    "kategorie": "Luftrettung",
+    "adresse": "Penzliner Straße 56, 17235 Neustrelitz",
+    "stadt": "Neustrelitz",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Mecklenburgische Seenplatte"
+  },
+  {
+    "name": "Christoph 49 - Bad Saarow",
+    "kategorie": "Luftrettung",
+    "adresse": "Pieskower Straße 33, 15526 Bad Saarow",
+    "stadt": "Bad Saarow",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Helios Klinikum Bad Saarow"
+  },
+  {
+    "name": "Christoph 51 - Stuttgart Pattonville",
+    "kategorie": "Luftrettung",
+    "adresse": "Prießnitzweg 24, 70374 Stuttgart",
+    "stadt": "Stuttgart",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Flugplatz Pattonville"
+  },
+  {
+    "name": "Christoph 53 - Mannheim",
+    "kategorie": "Luftrettung",
+    "adresse": "Theodor-Kutzer-Ufer 1, 68167 Mannheim",
+    "stadt": "Mannheim",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Uniklinik Mannheim"
+  },
+  {
+    "name": "Christoph 54 - Freiburg",
+    "kategorie": "Luftrettung",
+    "adresse": "Hugstetter Straße 55, 79106 Freiburg",
+    "stadt": "Freiburg",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Uniklinik Freiburg / Schwarzwald"
+  },
+  {
+    "name": "Christoph 55 - Bautzen / Löbau",
+    "kategorie": "Luftrettung",
+    "adresse": "Am Flugplatz 1, 02625 Bautzen",
+    "stadt": "Bautzen",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Oberlausitz"
+  },
+  {
+    "name": "Christoph 60 - Suhl",
+    "kategorie": "Luftrettung",
+    "adresse": "Albert-Schweitzer-Straße 2, 98527 Suhl",
+    "stadt": "Suhl",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - SRH Zentralklinikum Suhl / Thüringer Wald"
+  },
+  {
+    "name": "Christoph 61 - Leipzig",
+    "kategorie": "Luftrettung",
+    "adresse": "Liebigstraße 20, 04103 Leipzig",
+    "stadt": "Leipzig",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Uniklinik Leipzig"
+  },
+  {
+    "name": "Christoph 62 - Bautzen",
+    "kategorie": "Luftrettung",
+    "adresse": "Am Flugplatz 1, 02625 Bautzen",
+    "stadt": "Bautzen",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Flugplatz Bautzen / Oberlausitz"
+  },
+  {
+    "name": "Christoph 65 - Sindelfingen",
+    "kategorie": "Luftrettung",
+    "adresse": "Arthur-Gruber-Straße 70, 71065 Sindelfingen",
+    "stadt": "Sindelfingen",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Kliniken Sindelfingen / Böblingen"
+  },
+  {
+    "name": "Christoph 66 - Ederheim",
+    "kategorie": "Luftrettung",
+    "adresse": "Flugplatz Ederheim, 86739 Ederheim",
+    "stadt": "Ederheim",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Nördlingen / Ries"
+  },
+  {
+    "name": "Christoph 70 - Jena",
+    "kategorie": "Luftrettung",
+    "adresse": "Am Klinikum 1, 07747 Jena",
+    "stadt": "Jena",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Uniklinik Jena"
+  },
+  {
+    "name": "Christoph 71 - Güstrow",
+    "kategorie": "Luftrettung",
+    "adresse": "Friedrich-Trendelenburg-Allee 1, 18273 Güstrow",
+    "stadt": "Güstrow",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - KMG Klinikum Güstrow"
+  },
+  {
+    "name": "Christoph 73 - Karlsruhe / Baden-Baden",
+    "kategorie": "Luftrettung",
+    "adresse": "Flughafen Karlsruhe / Baden-Baden, 77836 Rheinmünster",
+    "stadt": "Rheinmünster",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - ITH - Intensivtransporthubschrauber"
+  },
+  {
+    "name": "Christoph 74 - Murnau",
+    "kategorie": "Luftrettung",
+    "adresse": "Prof.-Küntscher-Straße 8, 82418 Murnau",
+    "stadt": "Murnau",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - BG Unfallklinik Murnau / Alpen"
+  },
+  {
+    "name": "Christoph 75 - Cottbus",
+    "kategorie": "Luftrettung",
+    "adresse": "Thiemstraße 111, 03050 Cottbus",
+    "stadt": "Cottbus",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Carl-Thiem-Klinikum Cottbus"
+  },
+  {
+    "name": "Christoph 76 - Halle",
+    "kategorie": "Luftrettung",
+    "adresse": "Ernst-Grube-Straße 40, 06120 Halle",
+    "stadt": "Halle",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Uniklinik Halle"
+  },
+  {
+    "name": "Christoph 77 - Mainz",
+    "kategorie": "Luftrettung",
+    "adresse": "Langenbeckstraße 1, 55131 Mainz",
+    "stadt": "Mainz",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Unimedizin Mainz"
+  },
+  {
+    "name": "Christoph 78 - Eberswalde",
+    "kategorie": "Luftrettung",
+    "adresse": "Rudolf-Breitscheid-Straße 100, 16225 Eberswalde",
+    "stadt": "Eberswalde",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - GLG Werner Forßmann Klinikum"
+  },
+  {
+    "name": "Christoph 80 - Weiden",
+    "kategorie": "Luftrettung",
+    "adresse": "Söllnerstraße 16, 92637 Weiden",
+    "stadt": "Weiden",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Klinikum Weiden / Oberpfalz"
+  },
+  {
+    "name": "Christoph 81 - Hof",
+    "kategorie": "Luftrettung",
+    "adresse": "Eppenreuther Straße 9, 95032 Hof",
+    "stadt": "Hof",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Sana Klinikum Hof"
+  },
+  {
+    "name": "Christoph 82 - Hersfeld-Rotenburg",
+    "kategorie": "Luftrettung",
+    "adresse": "Seilerweg 29, 36251 Bad Hersfeld",
+    "stadt": "Bad Hersfeld",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "Johanniter - Klinikum Bad Hersfeld"
+  },
+  {
+    "name": "Christoph 83 - Neustadt an der Weinstraße",
+    "kategorie": "Luftrettung",
+    "adresse": "Stiftstraße 10, 67434 Neustadt",
+    "stadt": "Neustadt",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Hetzelstift Neustadt / Pfalz"
+  },
+  {
+    "name": "Christoph 84 - Bühl",
+    "kategorie": "Luftrettung",
+    "adresse": "Robert-Koch-Straße 70, 77815 Bühl",
+    "stadt": "Bühl",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Klinikum Mittelbaden Bühl"
+  },
+  {
+    "name": "Christoph 85 - Zwiesel",
+    "kategorie": "Luftrettung",
+    "adresse": "Arberlandstraße 15, 94227 Zwiesel",
+    "stadt": "Zwiesel",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Bayerischer Wald"
+  },
+  {
+    "name": "Christoph 86 - Augsburg / Donauwörth",
+    "kategorie": "Luftrettung",
+    "adresse": "Neudegger Allee 14, 86609 Donauwörth",
+    "stadt": "Donauwörth",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Donau-Ries Klinik Donauwörth"
+  },
+  {
+    "name": "Christoph 87 - Meppen",
+    "kategorie": "Luftrettung",
+    "adresse": "Ludmillenstraße 4, 49716 Meppen",
+    "stadt": "Meppen",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Ludmillenstift Meppen / Emsland"
+  },
+  {
+    "name": "Christoph 88 - Lübeck",
+    "kategorie": "Luftrettung",
+    "adresse": "Ratzeburger Allee 160, 23538 Lübeck",
+    "stadt": "Lübeck",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Uniklinik Lübeck"
+  },
+  {
+    "name": "Christoph 89 - Rheine",
+    "kategorie": "Luftrettung",
+    "adresse": "Frankenburgstraße 31, 48431 Rheine",
+    "stadt": "Rheine",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Mathias-Spital Rheine"
+  },
+  {
+    "name": "Christoph 90 - Greifswald",
+    "kategorie": "Luftrettung",
+    "adresse": "Ferdinand-Sauerbruch-Straße, 17475 Greifswald",
+    "stadt": "Greifswald",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Unimedizin Greifswald"
+  },
+  {
+    "name": "Christoph 91 - Flensburg",
+    "kategorie": "Luftrettung",
+    "adresse": "Waldstraße 17, 24939 Flensburg",
+    "stadt": "Flensburg",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Diako Flensburg"
+  },
+  {
+    "name": "Christoph 92 - Niebüll",
+    "kategorie": "Luftrettung",
+    "adresse": "Gather Landstraße 75, 25899 Niebüll",
+    "stadt": "Niebüll",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Klinikum Nordfriesland"
+  },
+  {
+    "name": "Christoph 93 - Westerstede",
+    "kategorie": "Luftrettung",
+    "adresse": "Ammerland-Klinik, Lange Straße 38, 26655 Westerstede",
+    "stadt": "Westerstede",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Ammerland-Klinik"
+  },
+  {
+    "name": "Christoph 94 - Gießen",
+    "kategorie": "Luftrettung",
+    "adresse": "Rudolf-Buchheim-Straße 8, 35392 Gießen",
+    "stadt": "Gießen",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "Johanniter - Uniklinik Gießen"
+  },
+  {
+    "name": "Christoph 95 - Köln / Bonn",
+    "kategorie": "Luftrettung",
+    "adresse": "Flughafen Köln-Bonn, 51147 Köln",
+    "stadt": "Köln",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - ITH - Flughafen Köln/Bonn"
+  },
+  {
+    "name": "Christoph 96 - Erfurt",
+    "kategorie": "Luftrettung",
+    "adresse": "Nordhäuser Straße 74, 99089 Erfurt",
+    "stadt": "Erfurt",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - Helios Klinikum Erfurt"
+  },
+  {
+    "name": "Christoph 97 - Jena / Erfurt",
+    "kategorie": "Luftrettung",
+    "adresse": "Am Klinikum 1, 07747 Jena",
+    "stadt": "Jena",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "DRF - ITH - Uniklinik Jena"
+  },
+  {
+    "name": "Christoph 98 - Berlin / Brandenburg",
+    "kategorie": "Luftrettung",
+    "adresse": "Flughafen Berlin-Brandenburg, 12521 Berlin",
+    "stadt": "Berlin",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - ITH - Flughafen BER"
+  },
+  {
+    "name": "Christoph 99 - St. Augustin",
+    "kategorie": "Luftrettung",
+    "adresse": "Arnold-Janssen-Straße 29, 53757 Sankt Augustin",
+    "stadt": "Sankt Augustin",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Asklepios Kinderklinik Sankt Augustin"
+  },
+  {
+    "name": "Christoph Europa 1 - Aachen",
+    "kategorie": "Luftrettung",
+    "adresse": "Pauwelsstraße 30, 52074 Aachen",
+    "stadt": "Aachen",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Uniklinik Aachen - Grenzüberschreitend NL/BE"
+  },
+  {
+    "name": "Christoph Europa 2 - Rheine",
+    "kategorie": "Luftrettung",
+    "adresse": "Flughafen Rheine-Bentlage, 48432 Rheine",
+    "stadt": "Rheine",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Grenzüberschreitend NL"
+  },
+  {
+    "name": "Christoph Europa 3 - Suben / Passau",
+    "kategorie": "Luftrettung",
+    "adresse": "Flugplatz Suben, 4975 Suben, Österreich",
+    "stadt": "Suben",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "ADAC - Grenzüberschreitend AT - Passau"
+  },
+  {
+    "name": "SAR 41 - Helgoland",
+    "kategorie": "Luftrettung",
+    "adresse": "Flughafen Helgoland, 27498 Helgoland",
+    "stadt": "Helgoland",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "Bundeswehr SAR - Seenotrettung Nordsee"
+  },
+  {
+    "name": "SAR 42 - Nörvenich",
+    "kategorie": "Luftrettung",
+    "adresse": "Fliegerhorst Nörvenich, 52388 Nörvenich",
+    "stadt": "Nörvenich",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "Bundeswehr SAR - Search and Rescue"
+  },
+  {
+    "name": "SAR 43 - Holzdorf",
+    "kategorie": "Luftrettung",
+    "adresse": "Fliegerhorst Holzdorf, 04916 Schönewalde",
+    "stadt": "Holzdorf",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "Bundeswehr SAR - Search and Rescue Ost"
+  },
+  {
+    "name": "SAR 44 - Niederstetten",
+    "kategorie": "Luftrettung",
+    "adresse": "Fliegerhorst Niederstetten, 97996 Niederstetten",
+    "stadt": "Niederstetten",
+    "telefon": "112",
+    "zeiten": "24h",
+    "notiz": "Bundeswehr SAR - Search and Rescue Süd"
+  }
+]
