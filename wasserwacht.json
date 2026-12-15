@@ -1,0 +1,245 @@
+[
+  {
+    "name": "Wasserwacht Bundesleitung",
+    "kategorie": "Wasserwacht",
+    "adresse": "Carstennstraße 58, 12205 Berlin",
+    "stadt": "Berlin",
+    "telefon": "030 - 854 04 0",
+    "zeiten": "Mo-Fr",
+    "notiz": "DRK Bundesleitung Wasserwacht"
+  },
+  {
+    "name": "Wasserwacht Dresden",
+    "kategorie": "Wasserwacht",
+    "adresse": "Bremer Straße 10d, 01067 Dresden",
+    "stadt": "Dresden",
+    "telefon": "0351 - 467 30 50",
+    "zeiten": "Nach Dienstplan",
+    "notiz": "DRK Kreisverband Dresden - Elbe + Badeseen"
+  },
+  {
+    "name": "Wasserwacht Meißen",
+    "kategorie": "Wasserwacht",
+    "adresse": "Großenhainer Straße 25, 01662 Meißen",
+    "stadt": "Meißen",
+    "telefon": "03521 - 73 40 20",
+    "zeiten": "Nach Dienstplan",
+    "notiz": "DRK Kreisverband Meißen - Elbe"
+  },
+  {
+    "name": "Wasserwacht Bautzen",
+    "kategorie": "Wasserwacht",
+    "adresse": "Wallstraße 5, 02625 Bautzen",
+    "stadt": "Bautzen",
+    "telefon": "03591 - 27 40",
+    "zeiten": "Nach Dienstplan",
+    "notiz": "Wachdienst am Olbasee Kleinsaubernitz"
+  },
+  {
+    "name": "Wasserwacht Plauen",
+    "kategorie": "Wasserwacht",
+    "adresse": "Kurze Straße 18-20, 08529 Plauen",
+    "stadt": "Plauen",
+    "telefon": "03741 - 12 73 7",
+    "zeiten": "Nach Dienstplan",
+    "notiz": "DRK Wasserwacht Plauen"
+  },
+  {
+    "name": "Wasserwacht Reichenbach / Talsperre Pöhl",
+    "kategorie": "Wasserwacht",
+    "adresse": "Humboldtstraße 45, 08468 Reichenbach",
+    "stadt": "Reichenbach",
+    "telefon": "0176 - 846 79 437",
+    "zeiten": "Saison Mai-Sep",
+    "notiz": "Wasserrettungswache Talsperre Pöhl"
+  },
+  {
+    "name": "Wasserwacht Glauchau",
+    "kategorie": "Wasserwacht",
+    "adresse": "Plantagenstraße 1a, 08371 Glauchau",
+    "stadt": "Glauchau",
+    "telefon": "03763 - 78 85 94",
+    "zeiten": "Nach Dienstplan",
+    "notiz": "DRK Kreisverband Glauchau"
+  },
+  {
+    "name": "Wasserwacht Freital",
+    "kategorie": "Wasserwacht",
+    "adresse": "Dresdner Straße 214, 01705 Freital",
+    "stadt": "Freital",
+    "telefon": "0351 - 64 96 60",
+    "zeiten": "Nach Dienstplan",
+    "notiz": "DRK Wasserwacht OG Freital"
+  },
+  {
+    "name": "Wasserwacht Warnemünde - Ostsee",
+    "kategorie": "Wasserwacht",
+    "adresse": "Strand, 18119 Warnemünde",
+    "stadt": "Warnemünde",
+    "telefon": "112",
+    "zeiten": "Saison Mai-Sep",
+    "notiz": "Strandwache Ostsee - Hauptstrand"
+  },
+  {
+    "name": "Wasserwacht Kühlungsborn - Ostsee",
+    "kategorie": "Wasserwacht",
+    "adresse": "Strand, 18225 Kühlungsborn",
+    "stadt": "Kühlungsborn",
+    "telefon": "112",
+    "zeiten": "Saison Mai-Sep",
+    "notiz": "Strandwache Ostsee"
+  },
+  {
+    "name": "Wasserwacht Zingst - Ostsee",
+    "kategorie": "Wasserwacht",
+    "adresse": "Strand, 18374 Zingst",
+    "stadt": "Zingst",
+    "telefon": "112",
+    "zeiten": "Saison Mai-Sep",
+    "notiz": "Hauptwache DRK-Wasserwacht Zingst"
+  },
+  {
+    "name": "Wasserwacht Binz / Rügen",
+    "kategorie": "Wasserwacht",
+    "adresse": "Strandpromenade, 18609 Binz",
+    "stadt": "Binz",
+    "telefon": "112",
+    "zeiten": "Saison Mai-Sep",
+    "notiz": "Strandwache Ostsee Rügen"
+  },
+  {
+    "name": "Wasserwacht Heringsdorf / Usedom",
+    "kategorie": "Wasserwacht",
+    "adresse": "Strandpromenade, 17424 Heringsdorf",
+    "stadt": "Heringsdorf",
+    "telefon": "112",
+    "zeiten": "Saison Mai-Sep",
+    "notiz": "Kaiserbäder Usedom"
+  },
+  {
+    "name": "Wasserwacht Travemünde - Ostsee",
+    "kategorie": "Wasserwacht",
+    "adresse": "Strand, 23570 Travemünde",
+    "stadt": "Travemünde",
+    "telefon": "112",
+    "zeiten": "Saison Mai-Sep",
+    "notiz": "Strandwache Lübecker Bucht"
+  },
+  {
+    "name": "Wasserwacht Timmendorfer Strand",
+    "kategorie": "Wasserwacht",
+    "adresse": "Strand, 23669 Timmendorfer Strand",
+    "stadt": "Timmendorfer Strand",
+    "telefon": "112",
+    "zeiten": "Saison Mai-Sep",
+    "notiz": "Strandwache Ostsee"
+  },
+  {
+    "name": "Wasserwacht Scharbeutz",
+    "kategorie": "Wasserwacht",
+    "adresse": "Strand, 23683 Scharbeutz",
+    "stadt": "Scharbeutz",
+    "telefon": "112",
+    "zeiten": "Saison Mai-Sep",
+    "notiz": "Strandwache Ostsee"
+  },
+  {
+    "name": "Wasserwacht Sylt - Westerland",
+    "kategorie": "Wasserwacht",
+    "adresse": "Strand, 25980 Westerland",
+    "stadt": "Westerland",
+    "telefon": "112",
+    "zeiten": "Saison Mai-Sep",
+    "notiz": "Strandwache Nordsee"
+  },
+  {
+    "name": "Wasserwacht Norderney - Nordsee",
+    "kategorie": "Wasserwacht",
+    "adresse": "Strand, 26548 Norderney",
+    "stadt": "Norderney",
+    "telefon": "112",
+    "zeiten": "Saison Mai-Sep",
+    "notiz": "Strandwache Nordsee"
+  },
+  {
+    "name": "Wasserwacht Borkum - Nordsee",
+    "kategorie": "Wasserwacht",
+    "adresse": "Strand, 26757 Borkum",
+    "stadt": "Borkum",
+    "telefon": "112",
+    "zeiten": "Saison Mai-Sep",
+    "notiz": "Strandwache Nordsee"
+  },
+  {
+    "name": "Wasserwacht Wannsee - Berlin",
+    "kategorie": "Wasserwacht",
+    "adresse": "Strandbad Wannsee, 14129 Berlin",
+    "stadt": "Berlin",
+    "telefon": "112",
+    "zeiten": "Saison Mai-Sep",
+    "notiz": "Größtes Strandbad Europas"
+  },
+  {
+    "name": "Wasserwacht Chiemsee - Prien",
+    "kategorie": "Wasserwacht",
+    "adresse": "Hafen, 83209 Prien am Chiemsee",
+    "stadt": "Prien",
+    "telefon": "112",
+    "zeiten": "Saison Mai-Sep",
+    "notiz": "Bayern - Chiemsee"
+  },
+  {
+    "name": "Wasserwacht Starnberger See - Starnberg",
+    "kategorie": "Wasserwacht",
+    "adresse": "Seepromenade, 82319 Starnberg",
+    "stadt": "Starnberg",
+    "telefon": "112",
+    "zeiten": "Saison Mai-Sep",
+    "notiz": "Bayern - Starnberger See"
+  },
+  {
+    "name": "Wasserwacht Bodensee - Lindau",
+    "kategorie": "Wasserwacht",
+    "adresse": "Hafen, 88131 Lindau",
+    "stadt": "Lindau",
+    "telefon": "112",
+    "zeiten": "Saison Mai-Sep",
+    "notiz": "Bayern - Bodensee"
+  },
+  {
+    "name": "Wasserwacht Bodensee - Friedrichshafen",
+    "kategorie": "Wasserwacht",
+    "adresse": "Hafen, 88045 Friedrichshafen",
+    "stadt": "Friedrichshafen",
+    "telefon": "112",
+    "zeiten": "Saison Mai-Sep",
+    "notiz": "Bodensee"
+  },
+  {
+    "name": "Wasserwacht Regensburg - Donau",
+    "kategorie": "Wasserwacht",
+    "adresse": "Donau, 93047 Regensburg",
+    "stadt": "Regensburg",
+    "telefon": "112",
+    "zeiten": "Nach Dienstplan",
+    "notiz": "Geburtsstadt der Wasserwacht 1883 - Donau-Hochwasser"
+  },
+  {
+    "name": "Wasserwacht Ingolstadt - Donau",
+    "kategorie": "Wasserwacht",
+    "adresse": "Donau, 85049 Ingolstadt",
+    "stadt": "Ingolstadt",
+    "telefon": "112",
+    "zeiten": "Nach Dienstplan",
+    "notiz": "Donau - Katastrophenschutz"
+  },
+  {
+    "name": "Wasserwacht Mülheim an der Ruhr",
+    "kategorie": "Wasserwacht",
+    "adresse": "Entenfang, 45468 Mülheim an der Ruhr",
+    "stadt": "Mülheim",
+    "telefon": "112",
+    "zeiten": "Saison Mai-Sep",
+    "notiz": "Station Entenfang + Ruhr"
+  }
+]
