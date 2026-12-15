@@ -1,1019 +1,114 @@
 [
-  {
-    "name": "Notaufnahme Universitätsklinikum Dresden",
-    "kategorie": "Notaufnahme",
-    "adresse": "Fetscherstraße 74, 01307 Dresden",
-    "stadt": "Dresden",
-    "telefon": "0351 - 458 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Uniklinik - Maximalversorgung - Notaufnahme Haus 27"
-  },
-  {
-    "name": "Notaufnahme Städtisches Klinikum Dresden Friedrichstadt",
-    "kategorie": "Notaufnahme",
-    "adresse": "Friedrichstraße 41, 01067 Dresden",
-    "stadt": "Dresden",
-    "telefon": "0351 - 480 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Städtisches Klinikum - Zentrale Notaufnahme"
-  },
-  {
-    "name": "Notaufnahme Städtisches Klinikum Dresden Neustadt",
-    "kategorie": "Notaufnahme",
-    "adresse": "Industriestraße 40, 01129 Dresden",
-    "stadt": "Dresden",
-    "telefon": "0351 - 856 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Standort Trachau"
-  },
-  {
-    "name": "Notaufnahme Herzzentrum Dresden",
-    "kategorie": "Notaufnahme",
-    "adresse": "Fetscherstraße 76, 01307 Dresden",
-    "stadt": "Dresden",
-    "telefon": "0351 - 450 0",
-    "zeiten": "24h",
-    "notiz": "Herz-Notfall - Chest Pain Unit"
-  },
-  {
-    "name": "Notaufnahme Diakonissenkrankenhaus Dresden",
-    "kategorie": "Notaufnahme",
-    "adresse": "Holzhofgasse 29, 01099 Dresden",
-    "stadt": "Dresden",
-    "telefon": "0351 - 810 0",
-    "zeiten": "24h",
-    "notiz": "Diako Dresden-Neustadt"
-  },
-  {
-    "name": "Notaufnahme St. Joseph-Stift Dresden",
-    "kategorie": "Notaufnahme",
-    "adresse": "Wintergartenstraße 15, 01307 Dresden",
-    "stadt": "Dresden",
-    "telefon": "0351 - 444 0",
-    "zeiten": "24h",
-    "notiz": "Dresden Mitte"
-  },
-  {
-    "name": "Notaufnahme Helios Klinikum Pirna",
-    "kategorie": "Notaufnahme",
-    "adresse": "Struppener Straße 13, 01796 Pirna",
-    "stadt": "Pirna",
-    "telefon": "03501 - 711 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Sächsische Schweiz"
-  },
-  {
-    "name": "Notaufnahme Elblandklinikum Meißen",
-    "kategorie": "Notaufnahme",
-    "adresse": "Nassauweg 7, 01662 Meißen",
-    "stadt": "Meißen",
-    "telefon": "03521 - 743 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Elblandklinikum"
-  },
-  {
-    "name": "Notaufnahme Elblandklinikum Radebeul",
-    "kategorie": "Notaufnahme",
-    "adresse": "Heinrich-Zille-Straße 13, 01445 Radebeul",
-    "stadt": "Radebeul",
-    "telefon": "0351 - 833 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Radebeul"
-  },
-  {
-    "name": "Notaufnahme Klinikum Freital",
-    "kategorie": "Notaufnahme",
-    "adresse": "Bürgerstraße 7, 01705 Freital",
-    "stadt": "Freital",
-    "telefon": "0351 - 646 60",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Weißeritztal-Kliniken"
-  },
-  {
-    "name": "Notaufnahme Oberlausitz-Kliniken Bautzen",
-    "kategorie": "Notaufnahme",
-    "adresse": "Am Stadtwall 3, 02625 Bautzen",
-    "stadt": "Bautzen",
-    "telefon": "03591 - 363 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Bautzen"
-  },
-  {
-    "name": "Notaufnahme Klinikum Görlitz",
-    "kategorie": "Notaufnahme",
-    "adresse": "Girbigsdorfer Straße 1, 02828 Görlitz",
-    "stadt": "Görlitz",
-    "telefon": "03581 - 37 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Görlitz"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Leipzig",
-    "kategorie": "Notaufnahme",
-    "adresse": "Liebigstraße 20, 04103 Leipzig",
-    "stadt": "Leipzig",
-    "telefon": "0341 - 97 10 900",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Uniklinik - Maximalversorgung"
-  },
-  {
-    "name": "Notaufnahme Klinikum St. Georg Leipzig",
-    "kategorie": "Notaufnahme",
-    "adresse": "Delitzscher Straße 141, 04129 Leipzig",
-    "stadt": "Leipzig",
-    "telefon": "0341 - 909 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "St. Georg"
-  },
-  {
-    "name": "Notaufnahme Helios Park-Klinikum Leipzig",
-    "kategorie": "Notaufnahme",
-    "adresse": "Strümpellstraße 41, 04289 Leipzig",
-    "stadt": "Leipzig",
-    "telefon": "0341 - 864 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Leipzig Südost"
-  },
-  {
-    "name": "Notaufnahme Klinikum Chemnitz",
-    "kategorie": "Notaufnahme",
-    "adresse": "Flemmingstraße 2, 09116 Chemnitz",
-    "stadt": "Chemnitz",
-    "telefon": "0371 - 333 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Maximalversorgung"
-  },
-  {
-    "name": "Notaufnahme Heinrich-Braun-Klinikum Zwickau",
-    "kategorie": "Notaufnahme",
-    "adresse": "Karl-Keil-Straße 35, 08060 Zwickau",
-    "stadt": "Zwickau",
-    "telefon": "0375 - 51 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "HBK Zwickau"
-  },
-  {
-    "name": "Notaufnahme Helios Vogtland-Klinikum Plauen",
-    "kategorie": "Notaufnahme",
-    "adresse": "Röntgenstraße 2, 08529 Plauen",
-    "stadt": "Plauen",
-    "telefon": "03741 - 49 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Plauen"
-  },
-  {
-    "name": "Notaufnahme Charité Virchow-Klinikum Berlin",
-    "kategorie": "Notaufnahme",
-    "adresse": "Augustenburger Platz 1, 13353 Berlin",
-    "stadt": "Berlin",
-    "telefon": "030 - 450 50",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Charité - Notaufnahme"
-  },
-  {
-    "name": "Notaufnahme Charité Campus Mitte Berlin",
-    "kategorie": "Notaufnahme",
-    "adresse": "Charitéplatz 1, 10117 Berlin",
-    "stadt": "Berlin",
-    "telefon": "030 - 450 50",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Charité Mitte"
-  },
-  {
-    "name": "Notaufnahme Charité Benjamin Franklin Berlin",
-    "kategorie": "Notaufnahme",
-    "adresse": "Hindenburgdamm 30, 12203 Berlin",
-    "stadt": "Berlin",
-    "telefon": "030 - 450 50",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Charité Steglitz"
-  },
-  {
-    "name": "Notaufnahme Unfallkrankenhaus Berlin",
-    "kategorie": "Notaufnahme",
-    "adresse": "Warener Straße 7, 12683 Berlin",
-    "stadt": "Berlin",
-    "telefon": "030 - 568 10",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "UKB - Unfall"
-  },
-  {
-    "name": "Notaufnahme Vivantes Neukölln",
-    "kategorie": "Notaufnahme",
-    "adresse": "Rudower Straße 48, 12351 Berlin",
-    "stadt": "Berlin",
-    "telefon": "030 - 130 14 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Vivantes"
-  },
-  {
-    "name": "Notaufnahme Vivantes Friedrichshain",
-    "kategorie": "Notaufnahme",
-    "adresse": "Landsberger Allee 49, 10249 Berlin",
-    "stadt": "Berlin",
-    "telefon": "030 - 130 23 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Vivantes"
-  },
-  {
-    "name": "Notaufnahme Helios Berlin-Buch",
-    "kategorie": "Notaufnahme",
-    "adresse": "Schwanebecker Chaussee 50, 13125 Berlin",
-    "stadt": "Berlin",
-    "telefon": "030 - 940 10",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Helios Buch"
-  },
-  {
-    "name": "Notaufnahme UKE Hamburg-Eppendorf",
-    "kategorie": "Notaufnahme",
-    "adresse": "Martinistraße 52, 20246 Hamburg",
-    "stadt": "Hamburg",
-    "telefon": "040 - 741 00",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "UKE - Maximalversorgung"
-  },
-  {
-    "name": "Notaufnahme BG Klinikum Hamburg Boberg",
-    "kategorie": "Notaufnahme",
-    "adresse": "Bergedorfer Straße 10, 21033 Hamburg",
-    "stadt": "Hamburg",
-    "telefon": "040 - 730 60",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "BG - Unfall"
-  },
-  {
-    "name": "Notaufnahme Asklepios St. Georg Hamburg",
-    "kategorie": "Notaufnahme",
-    "adresse": "Lohmühlenstraße 5, 20099 Hamburg",
-    "stadt": "Hamburg",
-    "telefon": "040 - 181 88 50",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Asklepios"
-  },
-  {
-    "name": "Notaufnahme Asklepios Altona Hamburg",
-    "kategorie": "Notaufnahme",
-    "adresse": "Paul-Ehrlich-Straße 1, 22763 Hamburg",
-    "stadt": "Hamburg",
-    "telefon": "040 - 181 88 10",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Asklepios Altona"
-  },
-  {
-    "name": "Notaufnahme MHH Hannover",
-    "kategorie": "Notaufnahme",
-    "adresse": "Carl-Neuberg-Straße 1, 30625 Hannover",
-    "stadt": "Hannover",
-    "telefon": "0511 - 532 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Medizinische Hochschule Hannover"
-  },
-  {
-    "name": "Notaufnahme KRH Nordstadt Hannover",
-    "kategorie": "Notaufnahme",
-    "adresse": "Haltenhoffstraße 41, 30167 Hannover",
-    "stadt": "Hannover",
-    "telefon": "0511 - 970 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Klinikum Region Hannover"
-  },
-  {
-    "name": "Notaufnahme Universitätsmedizin Göttingen",
-    "kategorie": "Notaufnahme",
-    "adresse": "Robert-Koch-Straße 40, 37075 Göttingen",
-    "stadt": "Göttingen",
-    "telefon": "0551 - 39 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "UMG"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Münster",
-    "kategorie": "Notaufnahme",
-    "adresse": "Albert-Schweitzer-Campus 1, 48149 Münster",
-    "stadt": "Münster",
-    "telefon": "0251 - 83 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "UKM"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Köln",
-    "kategorie": "Notaufnahme",
-    "adresse": "Kerpener Straße 62, 50937 Köln",
-    "stadt": "Köln",
-    "telefon": "0221 - 478 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Uniklinik Köln"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Düsseldorf",
-    "kategorie": "Notaufnahme",
-    "adresse": "Moorenstraße 5, 40225 Düsseldorf",
-    "stadt": "Düsseldorf",
-    "telefon": "0211 - 81 00",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "UKD"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Essen",
-    "kategorie": "Notaufnahme",
-    "adresse": "Hufelandstraße 55, 45147 Essen",
-    "stadt": "Essen",
-    "telefon": "0201 - 723 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "UK Essen"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Bonn",
-    "kategorie": "Notaufnahme",
-    "adresse": "Venusberg-Campus 1, 53127 Bonn",
-    "stadt": "Bonn",
-    "telefon": "0228 - 287 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "UKB Bonn"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Aachen",
-    "kategorie": "Notaufnahme",
-    "adresse": "Pauwelsstraße 30, 52074 Aachen",
-    "stadt": "Aachen",
-    "telefon": "0241 - 80 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "RWTH Aachen"
-  },
-  {
-    "name": "Notaufnahme BG Klinikum Duisburg",
-    "kategorie": "Notaufnahme",
-    "adresse": "Großenbaumer Allee 250, 47249 Duisburg",
-    "stadt": "Duisburg",
-    "telefon": "0203 - 768 80",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "BG - Unfall"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Frankfurt",
-    "kategorie": "Notaufnahme",
-    "adresse": "Theodor-Stern-Kai 7, 60590 Frankfurt",
-    "stadt": "Frankfurt",
-    "telefon": "069 - 630 10",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Goethe-Universität"
-  },
-  {
-    "name": "Notaufnahme BG Unfallklinik Frankfurt",
-    "kategorie": "Notaufnahme",
-    "adresse": "Friedberger Landstraße 430, 60389 Frankfurt",
-    "stadt": "Frankfurt",
-    "telefon": "069 - 475 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "BG - Unfall"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Gießen",
-    "kategorie": "Notaufnahme",
-    "adresse": "Rudolf-Buchheim-Straße 8, 35392 Gießen",
-    "stadt": "Gießen",
-    "telefon": "0641 - 985 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "UKGM Gießen"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Marburg",
-    "kategorie": "Notaufnahme",
-    "adresse": "Baldingerstraße, 35043 Marburg",
-    "stadt": "Marburg",
-    "telefon": "06421 - 58 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "UKGM Marburg"
-  },
-  {
-    "name": "Notaufnahme Klinikum Kassel",
-    "kategorie": "Notaufnahme",
-    "adresse": "Mönchebergstraße 41, 34125 Kassel",
-    "stadt": "Kassel",
-    "telefon": "0561 - 980 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Gesundheit Nordhessen"
-  },
-  {
-    "name": "Notaufnahme Universitätsmedizin Mainz",
-    "kategorie": "Notaufnahme",
-    "adresse": "Langenbeckstraße 1, 55131 Mainz",
-    "stadt": "Mainz",
-    "telefon": "06131 - 17 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Unimedizin Mainz"
-  },
-  {
-    "name": "Notaufnahme Universitätsmedizin Mannheim",
-    "kategorie": "Notaufnahme",
-    "adresse": "Theodor-Kutzer-Ufer 1, 68167 Mannheim",
-    "stadt": "Mannheim",
-    "telefon": "0621 - 383 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "UMM"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Heidelberg",
-    "kategorie": "Notaufnahme",
-    "adresse": "Im Neuenheimer Feld 672, 69120 Heidelberg",
-    "stadt": "Heidelberg",
-    "telefon": "06221 - 56 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Uniklinik Heidelberg"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Freiburg",
-    "kategorie": "Notaufnahme",
-    "adresse": "Hugstetter Straße 55, 79106 Freiburg",
-    "stadt": "Freiburg",
-    "telefon": "0761 - 270 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Uniklinik Freiburg"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Tübingen",
-    "kategorie": "Notaufnahme",
-    "adresse": "Hoppe-Seyler-Straße 3, 72076 Tübingen",
-    "stadt": "Tübingen",
-    "telefon": "07071 - 29 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "UKT"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Ulm",
-    "kategorie": "Notaufnahme",
-    "adresse": "Albert-Einstein-Allee 23, 89081 Ulm",
-    "stadt": "Ulm",
-    "telefon": "0731 - 500 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Uniklinik Ulm"
-  },
-  {
-    "name": "Notaufnahme Klinikum Stuttgart Katharinenhospital",
-    "kategorie": "Notaufnahme",
-    "adresse": "Kriegsbergstraße 60, 70174 Stuttgart",
-    "stadt": "Stuttgart",
-    "telefon": "0711 - 278 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Klinikum Stuttgart"
-  },
-  {
-    "name": "Notaufnahme Städtisches Klinikum Karlsruhe",
-    "kategorie": "Notaufnahme",
-    "adresse": "Moltkestraße 90, 76133 Karlsruhe",
-    "stadt": "Karlsruhe",
-    "telefon": "0721 - 974 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Klinikum Karlsruhe"
-  },
-  {
-    "name": "Notaufnahme BG Unfallklinik Ludwigshafen",
-    "kategorie": "Notaufnahme",
-    "adresse": "Ludwig-Guttmann-Straße 13, 67071 Ludwigshafen",
-    "stadt": "Ludwigshafen",
-    "telefon": "0621 - 68 10 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "BG - Unfall / Hand"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum des Saarlandes Homburg",
-    "kategorie": "Notaufnahme",
-    "adresse": "Kirrberger Straße 100, 66421 Homburg",
-    "stadt": "Homburg",
-    "telefon": "06841 - 16 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "UKS Homburg"
-  },
-  {
-    "name": "Notaufnahme Klinikum Saarbrücken Winterberg",
-    "kategorie": "Notaufnahme",
-    "adresse": "Theodor-Heuss-Allee 122, 66119 Saarbrücken",
-    "stadt": "Saarbrücken",
-    "telefon": "0681 - 963 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Klinikum Saarbrücken"
-  },
-  {
-    "name": "Notaufnahme LMU Klinikum Großhadern München",
-    "kategorie": "Notaufnahme",
-    "adresse": "Marchioninistraße 15, 81377 München",
-    "stadt": "München",
-    "telefon": "089 - 440 00",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "LMU Großhadern"
-  },
-  {
-    "name": "Notaufnahme Klinikum rechts der Isar München",
-    "kategorie": "Notaufnahme",
-    "adresse": "Ismaninger Straße 22, 81675 München",
-    "stadt": "München",
-    "telefon": "089 - 414 00",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "TUM - Rechts der Isar"
-  },
-  {
-    "name": "Notaufnahme München Klinik Bogenhausen",
-    "kategorie": "Notaufnahme",
-    "adresse": "Englschalkinger Straße 77, 81925 München",
-    "stadt": "München",
-    "telefon": "089 - 927 00",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "München Klinik"
-  },
-  {
-    "name": "Notaufnahme BG Unfallklinik Murnau",
-    "kategorie": "Notaufnahme",
-    "adresse": "Prof.-Küntscher-Straße 8, 82418 Murnau",
-    "stadt": "Murnau",
-    "telefon": "08841 - 48 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "BG - Alpen"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Augsburg",
-    "kategorie": "Notaufnahme",
-    "adresse": "Stenglinstraße 2, 86156 Augsburg",
-    "stadt": "Augsburg",
-    "telefon": "0821 - 400 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Uniklinik Augsburg"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Regensburg",
-    "kategorie": "Notaufnahme",
-    "adresse": "Franz-Josef-Strauß-Allee 11, 93053 Regensburg",
-    "stadt": "Regensburg",
-    "telefon": "0941 - 944 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "UKR"
-  },
-  {
-    "name": "Notaufnahme Klinikum Nürnberg Süd",
-    "kategorie": "Notaufnahme",
-    "adresse": "Breslauer Straße 201, 90471 Nürnberg",
-    "stadt": "Nürnberg",
-    "telefon": "0911 - 398 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Klinikum Nürnberg"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Erlangen",
-    "kategorie": "Notaufnahme",
-    "adresse": "Maximiliansplatz 2, 91054 Erlangen",
-    "stadt": "Erlangen",
-    "telefon": "09131 - 85 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Uniklinik Erlangen"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Würzburg",
-    "kategorie": "Notaufnahme",
-    "adresse": "Josef-Schneider-Straße 2, 97080 Würzburg",
-    "stadt": "Würzburg",
-    "telefon": "0931 - 201 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "UKW"
-  },
-  {
-    "name": "Notaufnahme Klinikum Bayreuth",
-    "kategorie": "Notaufnahme",
-    "adresse": "Preuschwitzer Straße 101, 95445 Bayreuth",
-    "stadt": "Bayreuth",
-    "telefon": "0921 - 400 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Klinikum Bayreuth"
-  },
-  {
-    "name": "Notaufnahme UKSH Kiel",
-    "kategorie": "Notaufnahme",
-    "adresse": "Arnold-Heller-Straße 3, 24105 Kiel",
-    "stadt": "Kiel",
-    "telefon": "0431 - 500 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "UKSH Kiel"
-  },
-  {
-    "name": "Notaufnahme UKSH Lübeck",
-    "kategorie": "Notaufnahme",
-    "adresse": "Ratzeburger Allee 160, 23538 Lübeck",
-    "stadt": "Lübeck",
-    "telefon": "0451 - 500 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "UKSH Lübeck"
-  },
-  {
-    "name": "Notaufnahme Universitätsmedizin Rostock",
-    "kategorie": "Notaufnahme",
-    "adresse": "Schillingallee 35, 18057 Rostock",
-    "stadt": "Rostock",
-    "telefon": "0381 - 494 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Unimedizin Rostock"
-  },
-  {
-    "name": "Notaufnahme Universitätsmedizin Greifswald",
-    "kategorie": "Notaufnahme",
-    "adresse": "Ferdinand-Sauerbruch-Straße, 17475 Greifswald",
-    "stadt": "Greifswald",
-    "telefon": "03834 - 86 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Unimedizin Greifswald"
-  },
-  {
-    "name": "Notaufnahme Helios Klinikum Schwerin",
-    "kategorie": "Notaufnahme",
-    "adresse": "Wismarsche Straße 393, 19049 Schwerin",
-    "stadt": "Schwerin",
-    "telefon": "0385 - 520 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Helios Schwerin"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Magdeburg",
-    "kategorie": "Notaufnahme",
-    "adresse": "Leipziger Straße 44, 39120 Magdeburg",
-    "stadt": "Magdeburg",
-    "telefon": "0391 - 67 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Uniklinik Magdeburg"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Halle",
-    "kategorie": "Notaufnahme",
-    "adresse": "Ernst-Grube-Straße 40, 06120 Halle",
-    "stadt": "Halle",
-    "telefon": "0345 - 557 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "UK Halle"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Jena",
-    "kategorie": "Notaufnahme",
-    "adresse": "Am Klinikum 1, 07747 Jena",
-    "stadt": "Jena",
-    "telefon": "03641 - 93 20 00",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Uniklinik Jena"
-  },
-  {
-    "name": "Notaufnahme Helios Klinikum Erfurt",
-    "kategorie": "Notaufnahme",
-    "adresse": "Nordhäuser Straße 74, 99089 Erfurt",
-    "stadt": "Erfurt",
-    "telefon": "0361 - 781 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Helios Erfurt"
-  },
-  {
-    "name": "Notaufnahme Klinikum Bremen-Mitte",
-    "kategorie": "Notaufnahme",
-    "adresse": "St.-Jürgen-Straße 1, 28177 Bremen",
-    "stadt": "Bremen",
-    "telefon": "0421 - 497 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Gesundheit Nord"
-  },
-  {
-    "name": "Notaufnahme Klinikum Oldenburg",
-    "kategorie": "Notaufnahme",
-    "adresse": "Rahel-Straus-Straße 10, 26133 Oldenburg",
-    "stadt": "Oldenburg",
-    "telefon": "0441 - 403 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Universitätsklinik Oldenburg"
-  },
-  {
-    "name": "Notaufnahme Klinikum Ingolstadt",
-    "kategorie": "Notaufnahme",
-    "adresse": "Krumenauerstraße 25, 85049 Ingolstadt",
-    "stadt": "Ingolstadt",
-    "telefon": "0841 - 880 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Klinikum Ingolstadt"
-  },
-  {
-    "name": "Notaufnahme Klinikum Passau",
-    "kategorie": "Notaufnahme",
-    "adresse": "Innstraße 76, 94032 Passau",
-    "stadt": "Passau",
-    "telefon": "0851 - 530 00",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Klinikum Passau"
-  },
-  {
-    "name": "Notaufnahme Klinikum Traunstein",
-    "kategorie": "Notaufnahme",
-    "adresse": "Cuno-Niggl-Straße 3, 83278 Traunstein",
-    "stadt": "Traunstein",
-    "telefon": "0861 - 705 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Kliniken Südostbayern"
-  },
-  {
-    "name": "Notaufnahme Klinikum Kempten",
-    "kategorie": "Notaufnahme",
-    "adresse": "Robert-Weixler-Straße 50, 87439 Kempten",
-    "stadt": "Kempten",
-    "telefon": "0831 - 530 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Allgäu"
-  },
-  {
-    "name": "Notaufnahme Klinikum Coburg",
-    "kategorie": "Notaufnahme",
-    "adresse": "Ketschendorfer Straße 33, 96450 Coburg",
-    "stadt": "Coburg",
-    "telefon": "09561 - 22 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "REGIOMED Coburg"
-  },
-  {
-    "name": "Notaufnahme Klinikum Fulda",
-    "kategorie": "Notaufnahme",
-    "adresse": "Pacelliallee 4, 36043 Fulda",
-    "stadt": "Fulda",
-    "telefon": "0661 - 84 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Klinikum Fulda"
-  },
-  {
-    "name": "Notaufnahme Klinikum Darmstadt",
-    "kategorie": "Notaufnahme",
-    "adresse": "Grafenstraße 9, 64283 Darmstadt",
-    "stadt": "Darmstadt",
-    "telefon": "06151 - 107 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Klinikum Darmstadt"
-  },
-  {
-    "name": "Notaufnahme Helios Dr. Horst Schmidt Kliniken Wiesbaden",
-    "kategorie": "Notaufnahme",
-    "adresse": "Ludwig-Erhard-Straße 100, 65199 Wiesbaden",
-    "stadt": "Wiesbaden",
-    "telefon": "0611 - 43 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "HSK Wiesbaden"
-  },
-  {
-    "name": "Notaufnahme Sana Klinikum Offenbach",
-    "kategorie": "Notaufnahme",
-    "adresse": "Starkenburgring 66, 63069 Offenbach",
-    "stadt": "Offenbach",
-    "telefon": "069 - 840 50",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Sana Offenbach"
-  },
-  {
-    "name": "Notaufnahme Klinikum Wolfsburg",
-    "kategorie": "Notaufnahme",
-    "adresse": "Sauerbruchstraße 7, 38440 Wolfsburg",
-    "stadt": "Wolfsburg",
-    "telefon": "05361 - 80 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Klinikum Wolfsburg"
-  },
-  {
-    "name": "Notaufnahme Städtisches Klinikum Braunschweig",
-    "kategorie": "Notaufnahme",
-    "adresse": "Salzdahlumer Straße 90, 38126 Braunschweig",
-    "stadt": "Braunschweig",
-    "telefon": "0531 - 595 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Braunschweig"
-  },
-  {
-    "name": "Notaufnahme Klinikum Osnabrück",
-    "kategorie": "Notaufnahme",
-    "adresse": "Am Finkenhügel 1, 49076 Osnabrück",
-    "stadt": "Osnabrück",
-    "telefon": "0541 - 405 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Klinikum Osnabrück"
-  },
-  {
-    "name": "Notaufnahme Klinikum Bielefeld Mitte",
-    "kategorie": "Notaufnahme",
-    "adresse": "Teutoburger Straße 50, 33604 Bielefeld",
-    "stadt": "Bielefeld",
-    "telefon": "0521 - 581 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Klinikum Bielefeld"
-  },
-  {
-    "name": "Notaufnahme Klinikum Dortmund",
-    "kategorie": "Notaufnahme",
-    "adresse": "Beurhausstraße 40, 44137 Dortmund",
-    "stadt": "Dortmund",
-    "telefon": "0231 - 953 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Maximalversorgung"
-  },
-  {
-    "name": "Notaufnahme Klinikum Bochum",
-    "kategorie": "Notaufnahme",
-    "adresse": "Gudrunstraße 56, 44791 Bochum",
-    "stadt": "Bochum",
-    "telefon": "0234 - 509 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Klinikum Bochum"
-  },
-  {
-    "name": "Notaufnahme Helios Klinikum Wuppertal",
-    "kategorie": "Notaufnahme",
-    "adresse": "Heusnerstraße 40, 42283 Wuppertal",
-    "stadt": "Wuppertal",
-    "telefon": "0202 - 896 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Helios Wuppertal"
-  },
-  {
-    "name": "Notaufnahme Klinikum Leverkusen",
-    "kategorie": "Notaufnahme",
-    "adresse": "Am Gesundheitspark 11, 51375 Leverkusen",
-    "stadt": "Leverkusen",
-    "telefon": "0214 - 13 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Klinikum Leverkusen"
-  },
-  {
-    "name": "Notaufnahme Diakonie Klinikum Siegen",
-    "kategorie": "Notaufnahme",
-    "adresse": "Weidenauer Straße 76, 57076 Siegen",
-    "stadt": "Siegen",
-    "telefon": "0271 - 333 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Jung-Stilling Siegen"
-  },
-  {
-    "name": "Notaufnahme Brüderkrankenhaus Paderborn",
-    "kategorie": "Notaufnahme",
-    "adresse": "Husener Straße 50, 33098 Paderborn",
-    "stadt": "Paderborn",
-    "telefon": "05251 - 702 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Paderborn"
-  },
-  {
-    "name": "Notaufnahme Diako Flensburg",
-    "kategorie": "Notaufnahme",
-    "adresse": "Knuthstraße 1, 24939 Flensburg",
-    "stadt": "Flensburg",
-    "telefon": "0461 - 812 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Diako Flensburg"
-  },
-  {
-    "name": "Notaufnahme Klinikum Itzehoe",
-    "kategorie": "Notaufnahme",
-    "adresse": "Robert-Koch-Straße 2, 25524 Itzehoe",
-    "stadt": "Itzehoe",
-    "telefon": "04821 - 772 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Itzehoe"
-  },
-  {
-    "name": "Notaufnahme FEK Neumünster",
-    "kategorie": "Notaufnahme",
-    "adresse": "Friesenstraße 11, 24534 Neumünster",
-    "stadt": "Neumünster",
-    "telefon": "04321 - 405 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Friedrich-Ebert-Krankenhaus"
-  },
-  {
-    "name": "Notaufnahme Carl-Thiem-Klinikum Cottbus",
-    "kategorie": "Notaufnahme",
-    "adresse": "Thiemstraße 111, 03050 Cottbus",
-    "stadt": "Cottbus",
-    "telefon": "0355 - 460",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Cottbus"
-  },
-  {
-    "name": "Notaufnahme Universitätsklinikum Brandenburg",
-    "kategorie": "Notaufnahme",
-    "adresse": "Hochstraße 29, 14770 Brandenburg",
-    "stadt": "Brandenburg",
-    "telefon": "03381 - 41 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Brandenburg an der Havel"
-  },
-  {
-    "name": "Notaufnahme Klinikum Frankfurt (Oder)",
-    "kategorie": "Notaufnahme",
-    "adresse": "Müllroser Chaussee 7, 15236 Frankfurt (Oder)",
-    "stadt": "Frankfurt (Oder)",
-    "telefon": "0335 - 548 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Frankfurt Oder"
-  },
-  {
-    "name": "Notaufnahme Dietrich-Bonhoeffer-Klinikum Neubrandenburg",
-    "kategorie": "Notaufnahme",
-    "adresse": "Salvador-Allende-Straße 30, 17036 Neubrandenburg",
-    "stadt": "Neubrandenburg",
-    "telefon": "0395 - 775 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "DBK Neubrandenburg"
-  },
-  {
-    "name": "Notaufnahme Helios Hanseklinikum Stralsund",
-    "kategorie": "Notaufnahme",
-    "adresse": "Große Parower Straße 47, 18435 Stralsund",
-    "stadt": "Stralsund",
-    "telefon": "03831 - 35 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Stralsund"
-  },
-  {
-    "name": "Notaufnahme Hanse-Klinikum Wismar",
-    "kategorie": "Notaufnahme",
-    "adresse": "Störtebekerstraße 6, 23970 Wismar",
-    "stadt": "Wismar",
-    "telefon": "03841 - 33 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Wismar"
-  },
-  {
-    "name": "Notaufnahme KMG Klinikum Güstrow",
-    "kategorie": "Notaufnahme",
-    "adresse": "Friedrich-Trendelenburg-Allee 1, 18273 Güstrow",
-    "stadt": "Güstrow",
-    "telefon": "03843 - 340",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Güstrow"
-  },
-  {
-    "name": "Notaufnahme Klinikum Weimar",
-    "kategorie": "Notaufnahme",
-    "adresse": "Henry-van-de-Velde-Straße 2, 99425 Weimar",
-    "stadt": "Weimar",
-    "telefon": "03643 - 57 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Sophien- und Hufeland-Klinikum"
-  },
-  {
-    "name": "Notaufnahme SRH Wald-Klinikum Gera",
-    "kategorie": "Notaufnahme",
-    "adresse": "Straße des Friedens 122, 07548 Gera",
-    "stadt": "Gera",
-    "telefon": "0365 - 828 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Gera"
-  },
-  {
-    "name": "Notaufnahme Südharz Klinikum Nordhausen",
-    "kategorie": "Notaufnahme",
-    "adresse": "Dr.-Robert-Koch-Straße 39, 99734 Nordhausen",
-    "stadt": "Nordhausen",
-    "telefon": "03631 - 41 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Nordhausen"
-  },
-  {
-    "name": "Notaufnahme Mutterhaus Trier",
-    "kategorie": "Notaufnahme",
-    "adresse": "Feldstraße 16, 54290 Trier",
-    "stadt": "Trier",
-    "telefon": "0651 - 947 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Mutterhaus Trier"
-  },
-  {
-    "name": "Notaufnahme Gemeinschaftsklinikum Mittelrhein Koblenz Kemperhof",
-    "kategorie": "Notaufnahme",
-    "adresse": "Koblenzer Straße 115, 56073 Koblenz",
-    "stadt": "Koblenz",
-    "telefon": "0261 - 499 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Kemperhof Koblenz"
-  },
-  {
-    "name": "Notaufnahme Bundeswehrzentralkrankenhaus Koblenz",
-    "kategorie": "Notaufnahme",
-    "adresse": "Rübenacher Straße 170, 56072 Koblenz",
-    "stadt": "Koblenz",
-    "telefon": "0261 - 281 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "BwZKrhs"
-  },
-  {
-    "name": "Notaufnahme Westpfalz-Klinikum Kaiserslautern",
-    "kategorie": "Notaufnahme",
-    "adresse": "Hellmut-Hartert-Straße 1, 67655 Kaiserslautern",
-    "stadt": "Kaiserslautern",
-    "telefon": "0631 - 203 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Kaiserslautern"
-  },
-  {
-    "name": "Notaufnahme Klinikum Worms",
-    "kategorie": "Notaufnahme",
-    "adresse": "Gabriel-von-Seidl-Straße 81, 67550 Worms",
-    "stadt": "Worms",
-    "telefon": "06241 - 501 0",
-    "zeiten": "24h Notaufnahme",
-    "notiz": "Worms"
-  }
+  { "name": "Notaufnahme Universitätsklinikum Dresden", "kategorie": "Notaufnahme", "adresse": "Fetscherstraße 74, 01307 Dresden", "stadt": "Dresden", "telefon": "0351 - 458 0", "zeiten": "24h Notaufnahme", "notiz": "Uniklinik - Maximalversorgung", "lat": 51.0558, "lng": 13.7775 },
+  { "name": "Notaufnahme Klinikum Dresden Friedrichstadt", "kategorie": "Notaufnahme", "adresse": "Friedrichstraße 41, 01067 Dresden", "stadt": "Dresden", "telefon": "0351 - 480 0", "zeiten": "24h Notaufnahme", "notiz": "Zentrale Notaufnahme", "lat": 51.0575, "lng": 13.7195 },
+  { "name": "Notaufnahme Klinikum Dresden Neustadt", "kategorie": "Notaufnahme", "adresse": "Industriestraße 40, 01129 Dresden", "stadt": "Dresden", "telefon": "0351 - 856 0", "zeiten": "24h Notaufnahme", "notiz": "Standort Trachau", "lat": 51.0903, "lng": 13.7112 },
+  { "name": "Notaufnahme Herzzentrum Dresden", "kategorie": "Notaufnahme", "adresse": "Fetscherstraße 76, 01307 Dresden", "stadt": "Dresden", "telefon": "0351 - 450 0", "zeiten": "24h", "notiz": "Herz-Notfall", "lat": 51.0565, "lng": 13.7790 },
+  { "name": "Notaufnahme Diakonissenkrankenhaus Dresden", "kategorie": "Notaufnahme", "adresse": "Holzhofgasse 29, 01099 Dresden", "stadt": "Dresden", "telefon": "0351 - 810 0", "zeiten": "24h", "notiz": "Diako Neustadt", "lat": 51.0635, "lng": 13.7560 },
+  { "name": "Notaufnahme St. Joseph-Stift Dresden", "kategorie": "Notaufnahme", "adresse": "Wintergartenstraße 15, 01307 Dresden", "stadt": "Dresden", "telefon": "0351 - 444 0", "zeiten": "24h", "notiz": "Dresden Mitte", "lat": 51.0445, "lng": 13.7550 },
+  { "name": "Notaufnahme Helios Klinikum Pirna", "kategorie": "Notaufnahme", "adresse": "Struppener Straße 13, 01796 Pirna", "stadt": "Pirna", "telefon": "03501 - 711 0", "zeiten": "24h Notaufnahme", "notiz": "Sächsische Schweiz", "lat": 50.9560, "lng": 13.9400 },
+  { "name": "Notaufnahme Elblandklinikum Meißen", "kategorie": "Notaufnahme", "adresse": "Nassauweg 7, 01662 Meißen", "stadt": "Meißen", "telefon": "03521 - 743 0", "zeiten": "24h Notaufnahme", "notiz": "Elblandklinikum", "lat": 51.1625, "lng": 13.4730 },
+  { "name": "Notaufnahme Elblandklinikum Radebeul", "kategorie": "Notaufnahme", "adresse": "Heinrich-Zille-Straße 13, 01445 Radebeul", "stadt": "Radebeul", "telefon": "0351 - 833 0", "zeiten": "24h Notaufnahme", "notiz": "Radebeul", "lat": 51.1020, "lng": 13.6730 },
+  { "name": "Notaufnahme Klinikum Freital", "kategorie": "Notaufnahme", "adresse": "Bürgerstraße 7, 01705 Freital", "stadt": "Freital", "telefon": "0351 - 646 60", "zeiten": "24h Notaufnahme", "notiz": "Weißeritztal", "lat": 51.0160, "lng": 13.6500 },
+  { "name": "Notaufnahme Oberlausitz-Kliniken Bautzen", "kategorie": "Notaufnahme", "adresse": "Am Stadtwall 3, 02625 Bautzen", "stadt": "Bautzen", "telefon": "03591 - 363 0", "zeiten": "24h Notaufnahme", "notiz": "Bautzen", "lat": 51.1800, "lng": 14.4300 },
+  { "name": "Notaufnahme Klinikum Görlitz", "kategorie": "Notaufnahme", "adresse": "Girbigsdorfer Straße 1, 02828 Görlitz", "stadt": "Görlitz", "telefon": "03581 - 37 0", "zeiten": "24h Notaufnahme", "notiz": "Görlitz", "lat": 51.1550, "lng": 14.9800 },
+  { "name": "Notaufnahme Universitätsklinikum Leipzig", "kategorie": "Notaufnahme", "adresse": "Liebigstraße 20, 04103 Leipzig", "stadt": "Leipzig", "telefon": "0341 - 97 10 900", "zeiten": "24h Notaufnahme", "notiz": "Uniklinik", "lat": 51.3290, "lng": 12.3730 },
+  { "name": "Notaufnahme Klinikum St. Georg Leipzig", "kategorie": "Notaufnahme", "adresse": "Delitzscher Straße 141, 04129 Leipzig", "stadt": "Leipzig", "telefon": "0341 - 909 0", "zeiten": "24h Notaufnahme", "notiz": "St. Georg", "lat": 51.3620, "lng": 12.3810 },
+  { "name": "Notaufnahme Helios Park-Klinikum Leipzig", "kategorie": "Notaufnahme", "adresse": "Strümpellstraße 41, 04289 Leipzig", "stadt": "Leipzig", "telefon": "0341 - 864 0", "zeiten": "24h Notaufnahme", "notiz": "Leipzig Südost", "lat": 51.3110, "lng": 12.4250 },
+  { "name": "Notaufnahme Klinikum Chemnitz", "kategorie": "Notaufnahme", "adresse": "Flemmingstraße 2, 09116 Chemnitz", "stadt": "Chemnitz", "telefon": "0371 - 333 0", "zeiten": "24h Notaufnahme", "notiz": "Maximalversorgung", "lat": 50.8320, "lng": 12.9160 },
+  { "name": "Notaufnahme Heinrich-Braun-Klinikum Zwickau", "kategorie": "Notaufnahme", "adresse": "Karl-Keil-Straße 35, 08060 Zwickau", "stadt": "Zwickau", "telefon": "0375 - 51 0", "zeiten": "24h Notaufnahme", "notiz": "HBK Zwickau", "lat": 50.7280, "lng": 12.4920 },
+  { "name": "Notaufnahme Helios Vogtland-Klinikum Plauen", "kategorie": "Notaufnahme", "adresse": "Röntgenstraße 2, 08529 Plauen", "stadt": "Plauen", "telefon": "03741 - 49 0", "zeiten": "24h Notaufnahme", "notiz": "Plauen", "lat": 50.4950, "lng": 12.1350 },
+  { "name": "Notaufnahme Charité Virchow-Klinikum Berlin", "kategorie": "Notaufnahme", "adresse": "Augustenburger Platz 1, 13353 Berlin", "stadt": "Berlin", "telefon": "030 - 450 50", "zeiten": "24h Notaufnahme", "notiz": "Charité", "lat": 52.5430, "lng": 13.3430 },
+  { "name": "Notaufnahme Charité Campus Mitte Berlin", "kategorie": "Notaufnahme", "adresse": "Charitéplatz 1, 10117 Berlin", "stadt": "Berlin", "telefon": "030 - 450 50", "zeiten": "24h Notaufnahme", "notiz": "Charité Mitte", "lat": 52.5250, "lng": 13.3790 },
+  { "name": "Notaufnahme Charité Benjamin Franklin Berlin", "kategorie": "Notaufnahme", "adresse": "Hindenburgdamm 30, 12203 Berlin", "stadt": "Berlin", "telefon": "030 - 450 50", "zeiten": "24h Notaufnahme", "notiz": "Charité Steglitz", "lat": 52.4440, "lng": 13.3180 },
+  { "name": "Notaufnahme Unfallkrankenhaus Berlin", "kategorie": "Notaufnahme", "adresse": "Warener Straße 7, 12683 Berlin", "stadt": "Berlin", "telefon": "030 - 568 10", "zeiten": "24h Notaufnahme", "notiz": "UKB - Unfall", "lat": 52.5220, "lng": 13.5510 },
+  { "name": "Notaufnahme Vivantes Neukölln", "kategorie": "Notaufnahme", "adresse": "Rudower Straße 48, 12351 Berlin", "stadt": "Berlin", "telefon": "030 - 130 14 0", "zeiten": "24h Notaufnahme", "notiz": "Vivantes", "lat": 52.4330, "lng": 13.4750 },
+  { "name": "Notaufnahme Vivantes Friedrichshain", "kategorie": "Notaufnahme", "adresse": "Landsberger Allee 49, 10249 Berlin", "stadt": "Berlin", "telefon": "030 - 130 23 0", "zeiten": "24h Notaufnahme", "notiz": "Vivantes", "lat": 52.5250, "lng": 13.4530 },
+  { "name": "Notaufnahme Helios Berlin-Buch", "kategorie": "Notaufnahme", "adresse": "Schwanebecker Chaussee 50, 13125 Berlin", "stadt": "Berlin", "telefon": "030 - 940 10", "zeiten": "24h Notaufnahme", "notiz": "Helios Buch", "lat": 52.6370, "lng": 13.5030 },
+  { "name": "Notaufnahme UKE Hamburg-Eppendorf", "kategorie": "Notaufnahme", "adresse": "Martinistraße 52, 20246 Hamburg", "stadt": "Hamburg", "telefon": "040 - 741 00", "zeiten": "24h Notaufnahme", "notiz": "UKE", "lat": 53.5940, "lng": 9.9730 },
+  { "name": "Notaufnahme BG Klinikum Hamburg Boberg", "kategorie": "Notaufnahme", "adresse": "Bergedorfer Straße 10, 21033 Hamburg", "stadt": "Hamburg", "telefon": "040 - 730 60", "zeiten": "24h Notaufnahme", "notiz": "BG - Unfall", "lat": 53.5110, "lng": 10.1530 },
+  { "name": "Notaufnahme Asklepios St. Georg Hamburg", "kategorie": "Notaufnahme", "adresse": "Lohmühlenstraße 5, 20099 Hamburg", "stadt": "Hamburg", "telefon": "040 - 181 88 50", "zeiten": "24h Notaufnahme", "notiz": "Asklepios", "lat": 53.5570, "lng": 10.0190 },
+  { "name": "Notaufnahme Asklepios Altona Hamburg", "kategorie": "Notaufnahme", "adresse": "Paul-Ehrlich-Straße 1, 22763 Hamburg", "stadt": "Hamburg", "telefon": "040 - 181 88 10", "zeiten": "24h Notaufnahme", "notiz": "Asklepios Altona", "lat": 53.5540, "lng": 9.9350 },
+  { "name": "Notaufnahme MHH Hannover", "kategorie": "Notaufnahme", "adresse": "Carl-Neuberg-Straße 1, 30625 Hannover", "stadt": "Hannover", "telefon": "0511 - 532 0", "zeiten": "24h Notaufnahme", "notiz": "Medizinische Hochschule", "lat": 52.3830, "lng": 9.8030 },
+  { "name": "Notaufnahme KRH Nordstadt Hannover", "kategorie": "Notaufnahme", "adresse": "Haltenhoffstraße 41, 30167 Hannover", "stadt": "Hannover", "telefon": "0511 - 970 0", "zeiten": "24h Notaufnahme", "notiz": "KRH", "lat": 52.3860, "lng": 9.7190 },
+  { "name": "Notaufnahme Universitätsmedizin Göttingen", "kategorie": "Notaufnahme", "adresse": "Robert-Koch-Straße 40, 37075 Göttingen", "stadt": "Göttingen", "telefon": "0551 - 39 0", "zeiten": "24h Notaufnahme", "notiz": "UMG", "lat": 51.5540, "lng": 9.9420 },
+  { "name": "Notaufnahme Universitätsklinikum Münster", "kategorie": "Notaufnahme", "adresse": "Albert-Schweitzer-Campus 1, 48149 Münster", "stadt": "Münster", "telefon": "0251 - 83 0", "zeiten": "24h Notaufnahme", "notiz": "UKM", "lat": 51.9640, "lng": 7.5990 },
+  { "name": "Notaufnahme Universitätsklinikum Köln", "kategorie": "Notaufnahme", "adresse": "Kerpener Straße 62, 50937 Köln", "stadt": "Köln", "telefon": "0221 - 478 0", "zeiten": "24h Notaufnahme", "notiz": "Uniklinik Köln", "lat": 50.9250, "lng": 6.9210 },
+  { "name": "Notaufnahme Universitätsklinikum Düsseldorf", "kategorie": "Notaufnahme", "adresse": "Moorenstraße 5, 40225 Düsseldorf", "stadt": "Düsseldorf", "telefon": "0211 - 81 00", "zeiten": "24h Notaufnahme", "notiz": "UKD", "lat": 51.1910, "lng": 6.7910 },
+  { "name": "Notaufnahme Universitätsklinikum Essen", "kategorie": "Notaufnahme", "adresse": "Hufelandstraße 55, 45147 Essen", "stadt": "Essen", "telefon": "0201 - 723 0", "zeiten": "24h Notaufnahme", "notiz": "UK Essen", "lat": 51.4370, "lng": 6.9890 },
+  { "name": "Notaufnahme Universitätsklinikum Bonn", "kategorie": "Notaufnahme", "adresse": "Venusberg-Campus 1, 53127 Bonn", "stadt": "Bonn", "telefon": "0228 - 287 0", "zeiten": "24h Notaufnahme", "notiz": "UKB Bonn", "lat": 50.7040, "lng": 7.1010 },
+  { "name": "Notaufnahme Universitätsklinikum Aachen", "kategorie": "Notaufnahme", "adresse": "Pauwelsstraße 30, 52074 Aachen", "stadt": "Aachen", "telefon": "0241 - 80 0", "zeiten": "24h Notaufnahme", "notiz": "RWTH Aachen", "lat": 50.7740, "lng": 6.0430 },
+  { "name": "Notaufnahme BG Klinikum Duisburg", "kategorie": "Notaufnahme", "adresse": "Großenbaumer Allee 250, 47249 Duisburg", "stadt": "Duisburg", "telefon": "0203 - 768 80", "zeiten": "24h Notaufnahme", "notiz": "BG - Unfall", "lat": 51.3710, "lng": 6.7850 },
+  { "name": "Notaufnahme Universitätsklinikum Frankfurt", "kategorie": "Notaufnahme", "adresse": "Theodor-Stern-Kai 7, 60590 Frankfurt", "stadt": "Frankfurt", "telefon": "069 - 630 10", "zeiten": "24h Notaufnahme", "notiz": "Goethe-Universität", "lat": 50.0950, "lng": 8.6520 },
+  { "name": "Notaufnahme BG Unfallklinik Frankfurt", "kategorie": "Notaufnahme", "adresse": "Friedberger Landstraße 430, 60389 Frankfurt", "stadt": "Frankfurt", "telefon": "069 - 475 0", "zeiten": "24h Notaufnahme", "notiz": "BG - Unfall", "lat": 50.1390, "lng": 8.7080 },
+  { "name": "Notaufnahme Universitätsklinikum Gießen", "kategorie": "Notaufnahme", "adresse": "Rudolf-Buchheim-Straße 8, 35392 Gießen", "stadt": "Gießen", "telefon": "0641 - 985 0", "zeiten": "24h Notaufnahme", "notiz": "UKGM Gießen", "lat": 50.5760, "lng": 8.6660 },
+  { "name": "Notaufnahme Universitätsklinikum Marburg", "kategorie": "Notaufnahme", "adresse": "Baldingerstraße, 35043 Marburg", "stadt": "Marburg", "telefon": "06421 - 58 0", "zeiten": "24h Notaufnahme", "notiz": "UKGM Marburg", "lat": 50.8070, "lng": 8.8110 },
+  { "name": "Notaufnahme Klinikum Kassel", "kategorie": "Notaufnahme", "adresse": "Mönchebergstraße 41, 34125 Kassel", "stadt": "Kassel", "telefon": "0561 - 980 0", "zeiten": "24h Notaufnahme", "notiz": "Gesundheit Nordhessen", "lat": 51.3220, "lng": 9.4750 },
+  { "name": "Notaufnahme Universitätsmedizin Mainz", "kategorie": "Notaufnahme", "adresse": "Langenbeckstraße 1, 55131 Mainz", "stadt": "Mainz", "telefon": "06131 - 17 0", "zeiten": "24h Notaufnahme", "notiz": "Unimedizin Mainz", "lat": 49.9940, "lng": 8.2610 },
+  { "name": "Notaufnahme Universitätsmedizin Mannheim", "kategorie": "Notaufnahme", "adresse": "Theodor-Kutzer-Ufer 1, 68167 Mannheim", "stadt": "Mannheim", "telefon": "0621 - 383 0", "zeiten": "24h Notaufnahme", "notiz": "UMM", "lat": 49.4920, "lng": 8.4830 },
+  { "name": "Notaufnahme Universitätsklinikum Heidelberg", "kategorie": "Notaufnahme", "adresse": "Im Neuenheimer Feld 672, 69120 Heidelberg", "stadt": "Heidelberg", "telefon": "06221 - 56 0", "zeiten": "24h Notaufnahme", "notiz": "Uniklinik Heidelberg", "lat": 49.4140, "lng": 8.6710 },
+  { "name": "Notaufnahme Universitätsklinikum Freiburg", "kategorie": "Notaufnahme", "adresse": "Hugstetter Straße 55, 79106 Freiburg", "stadt": "Freiburg", "telefon": "0761 - 270 0", "zeiten": "24h Notaufnahme", "notiz": "Uniklinik Freiburg", "lat": 48.0070, "lng": 7.8420 },
+  { "name": "Notaufnahme Universitätsklinikum Tübingen", "kategorie": "Notaufnahme", "adresse": "Hoppe-Seyler-Straße 3, 72076 Tübingen", "stadt": "Tübingen", "telefon": "07071 - 29 0", "zeiten": "24h Notaufnahme", "notiz": "UKT", "lat": 48.5240, "lng": 9.0550 },
+  { "name": "Notaufnahme Universitätsklinikum Ulm", "kategorie": "Notaufnahme", "adresse": "Albert-Einstein-Allee 23, 89081 Ulm", "stadt": "Ulm", "telefon": "0731 - 500 0", "zeiten": "24h Notaufnahme", "notiz": "Uniklinik Ulm", "lat": 48.4230, "lng": 9.9610 },
+  { "name": "Notaufnahme Klinikum Stuttgart Katharinenhospital", "kategorie": "Notaufnahme", "adresse": "Kriegsbergstraße 60, 70174 Stuttgart", "stadt": "Stuttgart", "telefon": "0711 - 278 0", "zeiten": "24h Notaufnahme", "notiz": "Klinikum Stuttgart", "lat": 48.7810, "lng": 9.1800 },
+  { "name": "Notaufnahme Städtisches Klinikum Karlsruhe", "kategorie": "Notaufnahme", "adresse": "Moltkestraße 90, 76133 Karlsruhe", "stadt": "Karlsruhe", "telefon": "0721 - 974 0", "zeiten": "24h Notaufnahme", "notiz": "Klinikum Karlsruhe", "lat": 49.0070, "lng": 8.3980 },
+  { "name": "Notaufnahme BG Unfallklinik Ludwigshafen", "kategorie": "Notaufnahme", "adresse": "Ludwig-Guttmann-Straße 13, 67071 Ludwigshafen", "stadt": "Ludwigshafen", "telefon": "0621 - 68 10 0", "zeiten": "24h Notaufnahme", "notiz": "BG - Unfall", "lat": 49.5120, "lng": 8.4530 },
+  { "name": "Notaufnahme Universitätsklinikum des Saarlandes Homburg", "kategorie": "Notaufnahme", "adresse": "Kirrberger Straße 100, 66421 Homburg", "stadt": "Homburg", "telefon": "06841 - 16 0", "zeiten": "24h Notaufnahme", "notiz": "UKS Homburg", "lat": 49.3270, "lng": 7.3410 },
+  { "name": "Notaufnahme Klinikum Saarbrücken Winterberg", "kategorie": "Notaufnahme", "adresse": "Theodor-Heuss-Allee 122, 66119 Saarbrücken", "stadt": "Saarbrücken", "telefon": "0681 - 963 0", "zeiten": "24h Notaufnahme", "notiz": "Klinikum Saarbrücken", "lat": 49.2360, "lng": 6.9970 },
+  { "name": "Notaufnahme LMU Klinikum Großhadern München", "kategorie": "Notaufnahme", "adresse": "Marchioninistraße 15, 81377 München", "stadt": "München", "telefon": "089 - 440 00", "zeiten": "24h Notaufnahme", "notiz": "LMU Großhadern", "lat": 48.1100, "lng": 11.4710 },
+  { "name": "Notaufnahme Klinikum rechts der Isar München", "kategorie": "Notaufnahme", "adresse": "Ismaninger Straße 22, 81675 München", "stadt": "München", "telefon": "089 - 414 00", "zeiten": "24h Notaufnahme", "notiz": "TUM", "lat": 48.1360, "lng": 11.5990 },
+  { "name": "Notaufnahme München Klinik Bogenhausen", "kategorie": "Notaufnahme", "adresse": "Englschalkinger Straße 77, 81925 München", "stadt": "München", "telefon": "089 - 927 00", "zeiten": "24h Notaufnahme", "notiz": "München Klinik", "lat": 48.1520, "lng": 11.6250 },
+  { "name": "Notaufnahme BG Unfallklinik Murnau", "kategorie": "Notaufnahme", "adresse": "Prof.-Küntscher-Straße 8, 82418 Murnau", "stadt": "Murnau", "telefon": "08841 - 48 0", "zeiten": "24h Notaufnahme", "notiz": "BG - Alpen", "lat": 47.6780, "lng": 11.2030 },
+  { "name": "Notaufnahme Universitätsklinikum Augsburg", "kategorie": "Notaufnahme", "adresse": "Stenglinstraße 2, 86156 Augsburg", "stadt": "Augsburg", "telefon": "0821 - 400 0", "zeiten": "24h Notaufnahme", "notiz": "Uniklinik Augsburg", "lat": 48.3810, "lng": 10.8360 },
+  { "name": "Notaufnahme Universitätsklinikum Regensburg", "kategorie": "Notaufnahme", "adresse": "Franz-Josef-Strauß-Allee 11, 93053 Regensburg", "stadt": "Regensburg", "telefon": "0941 - 944 0", "zeiten": "24h Notaufnahme", "notiz": "UKR", "lat": 49.0070, "lng": 12.0890 },
+  { "name": "Notaufnahme Klinikum Nürnberg Süd", "kategorie": "Notaufnahme", "adresse": "Breslauer Straße 201, 90471 Nürnberg", "stadt": "Nürnberg", "telefon": "0911 - 398 0", "zeiten": "24h Notaufnahme", "notiz": "Klinikum Nürnberg", "lat": 49.4120, "lng": 11.1210 },
+  { "name": "Notaufnahme Universitätsklinikum Erlangen", "kategorie": "Notaufnahme", "adresse": "Maximiliansplatz 2, 91054 Erlangen", "stadt": "Erlangen", "telefon": "09131 - 85 0", "zeiten": "24h Notaufnahme", "notiz": "Uniklinik Erlangen", "lat": 49.5980, "lng": 11.0050 },
+  { "name": "Notaufnahme Universitätsklinikum Würzburg", "kategorie": "Notaufnahme", "adresse": "Josef-Schneider-Straße 2, 97080 Würzburg", "stadt": "Würzburg", "telefon": "0931 - 201 0", "zeiten": "24h Notaufnahme", "notiz": "UKW", "lat": 49.8010, "lng": 9.9540 },
+  { "name": "Notaufnahme Klinikum Bayreuth", "kategorie": "Notaufnahme", "adresse": "Preuschwitzer Straße 101, 95445 Bayreuth", "stadt": "Bayreuth", "telefon": "0921 - 400 0", "zeiten": "24h Notaufnahme", "notiz": "Klinikum Bayreuth", "lat": 49.9430, "lng": 11.5780 },
+  { "name": "Notaufnahme UKSH Kiel", "kategorie": "Notaufnahme", "adresse": "Arnold-Heller-Straße 3, 24105 Kiel", "stadt": "Kiel", "telefon": "0431 - 500 0", "zeiten": "24h Notaufnahme", "notiz": "UKSH Kiel", "lat": 54.3310, "lng": 10.1320 },
+  { "name": "Notaufnahme UKSH Lübeck", "kategorie": "Notaufnahme", "adresse": "Ratzeburger Allee 160, 23538 Lübeck", "stadt": "Lübeck", "telefon": "0451 - 500 0", "zeiten": "24h Notaufnahme", "notiz": "UKSH Lübeck", "lat": 53.8610, "lng": 10.7000 },
+  { "name": "Notaufnahme Universitätsmedizin Rostock", "kategorie": "Notaufnahme", "adresse": "Schillingallee 35, 18057 Rostock", "stadt": "Rostock", "telefon": "0381 - 494 0", "zeiten": "24h Notaufnahme", "notiz": "Unimedizin Rostock", "lat": 54.0860, "lng": 12.1000 },
+  { "name": "Notaufnahme Universitätsmedizin Greifswald", "kategorie": "Notaufnahme", "adresse": "Ferdinand-Sauerbruch-Straße, 17475 Greifswald", "stadt": "Greifswald", "telefon": "03834 - 86 0", "zeiten": "24h Notaufnahme", "notiz": "Unimedizin Greifswald", "lat": 54.0890, "lng": 13.4080 },
+  { "name": "Notaufnahme Helios Klinikum Schwerin", "kategorie": "Notaufnahme", "adresse": "Wismarsche Straße 393, 19049 Schwerin", "stadt": "Schwerin", "telefon": "0385 - 520 0", "zeiten": "24h Notaufnahme", "notiz": "Helios Schwerin", "lat": 53.6410, "lng": 11.3860 },
+  { "name": "Notaufnahme Universitätsklinikum Magdeburg", "kategorie": "Notaufnahme", "adresse": "Leipziger Straße 44, 39120 Magdeburg", "stadt": "Magdeburg", "telefon": "0391 - 67 0", "zeiten": "24h Notaufnahme", "notiz": "Uniklinik Magdeburg", "lat": 52.1020, "lng": 11.6330 },
+  { "name": "Notaufnahme Universitätsklinikum Halle", "kategorie": "Notaufnahme", "adresse": "Ernst-Grube-Straße 40, 06120 Halle", "stadt": "Halle", "telefon": "0345 - 557 0", "zeiten": "24h Notaufnahme", "notiz": "UK Halle", "lat": 51.4870, "lng": 11.9700 },
+  { "name": "Notaufnahme Universitätsklinikum Jena", "kategorie": "Notaufnahme", "adresse": "Am Klinikum 1, 07747 Jena", "stadt": "Jena", "telefon": "03641 - 93 20 00", "zeiten": "24h Notaufnahme", "notiz": "Uniklinik Jena", "lat": 50.9180, "lng": 11.5730 },
+  { "name": "Notaufnahme Helios Klinikum Erfurt", "kategorie": "Notaufnahme", "adresse": "Nordhäuser Straße 74, 99089 Erfurt", "stadt": "Erfurt", "telefon": "0361 - 781 0", "zeiten": "24h Notaufnahme", "notiz": "Helios Erfurt", "lat": 50.9940, "lng": 11.0100 },
+  { "name": "Notaufnahme Klinikum Bremen-Mitte", "kategorie": "Notaufnahme", "adresse": "St.-Jürgen-Straße 1, 28177 Bremen", "stadt": "Bremen", "telefon": "0421 - 497 0", "zeiten": "24h Notaufnahme", "notiz": "Gesundheit Nord", "lat": 53.0790, "lng": 8.8390 },
+  { "name": "Notaufnahme Klinikum Oldenburg", "kategorie": "Notaufnahme", "adresse": "Rahel-Straus-Straße 10, 26133 Oldenburg", "stadt": "Oldenburg", "telefon": "0441 - 403 0", "zeiten": "24h Notaufnahme", "notiz": "Universitätsklinik Oldenburg", "lat": 53.1460, "lng": 8.2030 },
+  { "name": "Notaufnahme Klinikum Ingolstadt", "kategorie": "Notaufnahme", "adresse": "Krumenauerstraße 25, 85049 Ingolstadt", "stadt": "Ingolstadt", "telefon": "0841 - 880 0", "zeiten": "24h Notaufnahme", "notiz": "Klinikum Ingolstadt", "lat": 48.7710, "lng": 11.4280 },
+  { "name": "Notaufnahme Klinikum Passau", "kategorie": "Notaufnahme", "adresse": "Innstraße 76, 94032 Passau", "stadt": "Passau", "telefon": "0851 - 530 00", "zeiten": "24h Notaufnahme", "notiz": "Klinikum Passau", "lat": 48.5730, "lng": 13.4610 },
+  { "name": "Notaufnahme Klinikum Kempten", "kategorie": "Notaufnahme", "adresse": "Robert-Weixler-Straße 50, 87439 Kempten", "stadt": "Kempten", "telefon": "0831 - 530 0", "zeiten": "24h Notaufnahme", "notiz": "Allgäu", "lat": 47.7250, "lng": 10.3140 },
+  { "name": "Notaufnahme Klinikum Coburg", "kategorie": "Notaufnahme", "adresse": "Ketschendorfer Straße 33, 96450 Coburg", "stadt": "Coburg", "telefon": "09561 - 22 0", "zeiten": "24h Notaufnahme", "notiz": "REGIOMED Coburg", "lat": 50.2580, "lng": 10.9640 },
+  { "name": "Notaufnahme Klinikum Fulda", "kategorie": "Notaufnahme", "adresse": "Pacelliallee 4, 36043 Fulda", "stadt": "Fulda", "telefon": "0661 - 84 0", "zeiten": "24h Notaufnahme", "notiz": "Klinikum Fulda", "lat": 50.5550, "lng": 9.6820 },
+  { "name": "Notaufnahme Klinikum Darmstadt", "kategorie": "Notaufnahme", "adresse": "Grafenstraße 9, 64283 Darmstadt", "stadt": "Darmstadt", "telefon": "06151 - 107 0", "zeiten": "24h Notaufnahme", "notiz": "Klinikum Darmstadt", "lat": 49.8760, "lng": 8.6560 },
+  { "name": "Notaufnahme Helios Dr. Horst Schmidt Kliniken Wiesbaden", "kategorie": "Notaufnahme", "adresse": "Ludwig-Erhard-Straße 100, 65199 Wiesbaden", "stadt": "Wiesbaden", "telefon": "0611 - 43 0", "zeiten": "24h Notaufnahme", "notiz": "HSK Wiesbaden", "lat": 50.0830, "lng": 8.2400 },
+  { "name": "Notaufnahme Sana Klinikum Offenbach", "kategorie": "Notaufnahme", "adresse": "Starkenburgring 66, 63069 Offenbach", "stadt": "Offenbach", "telefon": "069 - 840 50", "zeiten": "24h Notaufnahme", "notiz": "Sana Offenbach", "lat": 50.0970, "lng": 8.7850 },
+  { "name": "Notaufnahme Klinikum Wolfsburg", "kategorie": "Notaufnahme", "adresse": "Sauerbruchstraße 7, 38440 Wolfsburg", "stadt": "Wolfsburg", "telefon": "05361 - 80 0", "zeiten": "24h Notaufnahme", "notiz": "Klinikum Wolfsburg", "lat": 52.4240, "lng": 10.7850 },
+  { "name": "Notaufnahme Städtisches Klinikum Braunschweig", "kategorie": "Notaufnahme", "adresse": "Salzdahlumer Straße 90, 38126 Braunschweig", "stadt": "Braunschweig", "telefon": "0531 - 595 0", "zeiten": "24h Notaufnahme", "notiz": "Braunschweig", "lat": 52.2540, "lng": 10.5230 },
+  { "name": "Notaufnahme Klinikum Osnabrück", "kategorie": "Notaufnahme", "adresse": "Am Finkenhügel 1, 49076 Osnabrück", "stadt": "Osnabrück", "telefon": "0541 - 405 0", "zeiten": "24h Notaufnahme", "notiz": "Klinikum Osnabrück", "lat": 52.2700, "lng": 8.0310 },
+  { "name": "Notaufnahme Klinikum Bielefeld Mitte", "kategorie": "Notaufnahme", "adresse": "Teutoburger Straße 50, 33604 Bielefeld", "stadt": "Bielefeld", "telefon": "0521 - 581 0", "zeiten": "24h Notaufnahme", "notiz": "Klinikum Bielefeld", "lat": 52.0120, "lng": 8.5320 },
+  { "name": "Notaufnahme Klinikum Dortmund", "kategorie": "Notaufnahme", "adresse": "Beurhausstraße 40, 44137 Dortmund", "stadt": "Dortmund", "telefon": "0231 - 953 0", "zeiten": "24h Notaufnahme", "notiz": "Maximalversorgung", "lat": 51.5130, "lng": 7.4630 },
+  { "name": "Notaufnahme Klinikum Bochum", "kategorie": "Notaufnahme", "adresse": "Gudrunstraße 56, 44791 Bochum", "stadt": "Bochum", "telefon": "0234 - 509 0", "zeiten": "24h Notaufnahme", "notiz": "Klinikum Bochum", "lat": 51.4870, "lng": 7.2150 },
+  { "name": "Notaufnahme Helios Klinikum Wuppertal", "kategorie": "Notaufnahme", "adresse": "Heusnerstraße 40, 42283 Wuppertal", "stadt": "Wuppertal", "telefon": "0202 - 896 0", "zeiten": "24h Notaufnahme", "notiz": "Helios Wuppertal", "lat": 51.2680, "lng": 7.1890 },
+  { "name": "Notaufnahme Klinikum Leverkusen", "kategorie": "Notaufnahme", "adresse": "Am Gesundheitspark 11, 51375 Leverkusen", "stadt": "Leverkusen", "telefon": "0214 - 13 0", "zeiten": "24h Notaufnahme", "notiz": "Klinikum Leverkusen", "lat": 51.0400, "lng": 7.0100 },
+  { "name": "Notaufnahme Diakonie Klinikum Siegen", "kategorie": "Notaufnahme", "adresse": "Weidenauer Straße 76, 57076 Siegen", "stadt": "Siegen", "telefon": "0271 - 333 0", "zeiten": "24h Notaufnahme", "notiz": "Jung-Stilling", "lat": 50.8820, "lng": 8.0320 },
+  { "name": "Notaufnahme Brüderkrankenhaus Paderborn", "kategorie": "Notaufnahme", "adresse": "Husener Straße 50, 33098 Paderborn", "stadt": "Paderborn", "telefon": "05251 - 702 0", "zeiten": "24h Notaufnahme", "notiz": "Paderborn", "lat": 51.7200, "lng": 8.7630 },
+  { "name": "Notaufnahme Diako Flensburg", "kategorie": "Notaufnahme", "adresse": "Knuthstraße 1, 24939 Flensburg", "stadt": "Flensburg", "telefon": "0461 - 812 0", "zeiten": "24h Notaufnahme", "notiz": "Diako Flensburg", "lat": 54.7840, "lng": 9.4370 },
+  { "name": "Notaufnahme Klinikum Itzehoe", "kategorie": "Notaufnahme", "adresse": "Robert-Koch-Straße 2, 25524 Itzehoe", "stadt": "Itzehoe", "telefon": "04821 - 772 0", "zeiten": "24h Notaufnahme", "notiz": "Itzehoe", "lat": 53.9190, "lng": 9.5160 },
+  { "name": "Notaufnahme FEK Neumünster", "kategorie": "Notaufnahme", "adresse": "Friesenstraße 11, 24534 Neumünster", "stadt": "Neumünster", "telefon": "04321 - 405 0", "zeiten": "24h Notaufnahme", "notiz": "Friedrich-Ebert-Krankenhaus", "lat": 54.0750, "lng": 9.9840 },
+  { "name": "Notaufnahme Carl-Thiem-Klinikum Cottbus", "kategorie": "Notaufnahme", "adresse": "Thiemstraße 111, 03050 Cottbus", "stadt": "Cottbus", "telefon": "0355 - 460", "zeiten": "24h Notaufnahme", "notiz": "Cottbus", "lat": 51.7590, "lng": 14.3290 },
+  { "name": "Notaufnahme Universitätsklinikum Brandenburg", "kategorie": "Notaufnahme", "adresse": "Hochstraße 29, 14770 Brandenburg", "stadt": "Brandenburg", "telefon": "03381 - 41 0", "zeiten": "24h Notaufnahme", "notiz": "Brandenburg an der Havel", "lat": 52.4090, "lng": 12.5530 },
+  { "name": "Notaufnahme Klinikum Frankfurt (Oder)", "kategorie": "Notaufnahme", "adresse": "Müllroser Chaussee 7, 15236 Frankfurt (Oder)", "stadt": "Frankfurt (Oder)", "telefon": "0335 - 548 0", "zeiten": "24h Notaufnahme", "notiz": "Frankfurt Oder", "lat": 52.3380, "lng": 14.5470 },
+  { "name": "Notaufnahme Dietrich-Bonhoeffer-Klinikum Neubrandenburg", "kategorie": "Notaufnahme", "adresse": "Salvador-Allende-Straße 30, 17036 Neubrandenburg", "stadt": "Neubrandenburg", "telefon": "0395 - 775 0", "zeiten": "24h Notaufnahme", "notiz": "DBK", "lat": 53.5580, "lng": 13.2760 },
+  { "name": "Notaufnahme Helios Hanseklinikum Stralsund", "kategorie": "Notaufnahme", "adresse": "Große Parower Straße 47, 18435 Stralsund", "stadt": "Stralsund", "telefon": "03831 - 35 0", "zeiten": "24h Notaufnahme", "notiz": "Stralsund", "lat": 54.3140, "lng": 13.0820 },
+  { "name": "Notaufnahme Hanse-Klinikum Wismar", "kategorie": "Notaufnahme", "adresse": "Störtebekerstraße 6, 23970 Wismar", "stadt": "Wismar", "telefon": "03841 - 33 0", "zeiten": "24h Notaufnahme", "notiz": "Wismar", "lat": 53.8890, "lng": 11.4660 },
+  { "name": "Notaufnahme KMG Klinikum Güstrow", "kategorie": "Notaufnahme", "adresse": "Friedrich-Trendelenburg-Allee 1, 18273 Güstrow", "stadt": "Güstrow", "telefon": "03843 - 340", "zeiten": "24h Notaufnahme", "notiz": "Güstrow", "lat": 53.7930, "lng": 12.1740 },
+  { "name": "Notaufnahme Klinikum Weimar", "kategorie": "Notaufnahme", "adresse": "Henry-van-de-Velde-Straße 2, 99425 Weimar", "stadt": "Weimar", "telefon": "03643 - 57 0", "zeiten": "24h Notaufnahme", "notiz": "Sophien- und Hufeland", "lat": 50.9790, "lng": 11.3220 },
+  { "name": "Notaufnahme SRH Wald-Klinikum Gera", "kategorie": "Notaufnahme", "adresse": "Straße des Friedens 122, 07548 Gera", "stadt": "Gera", "telefon": "0365 - 828 0", "zeiten": "24h Notaufnahme", "notiz": "Gera", "lat": 50.8840, "lng": 12.0820 },
+  { "name": "Notaufnahme Südharz Klinikum Nordhausen", "kategorie": "Notaufnahme", "adresse": "Dr.-Robert-Koch-Straße 39, 99734 Nordhausen", "stadt": "Nordhausen", "telefon": "03631 - 41 0", "zeiten": "24h Notaufnahme", "notiz": "Nordhausen", "lat": 51.5050, "lng": 10.7950 },
+  { "name": "Notaufnahme Mutterhaus Trier", "kategorie": "Notaufnahme", "adresse": "Feldstraße 16, 54290 Trier", "stadt": "Trier", "telefon": "0651 - 947 0", "zeiten": "24h Notaufnahme", "notiz": "Mutterhaus Trier", "lat": 49.7560, "lng": 6.6380 },
+  { "name": "Notaufnahme Gemeinschaftsklinikum Mittelrhein Koblenz", "kategorie": "Notaufnahme", "adresse": "Koblenzer Straße 115, 56073 Koblenz", "stadt": "Koblenz", "telefon": "0261 - 499 0", "zeiten": "24h Notaufnahme", "notiz": "Kemperhof", "lat": 50.3590, "lng": 7.5840 },
+  { "name": "Notaufnahme Bundeswehrzentralkrankenhaus Koblenz", "kategorie": "Notaufnahme", "adresse": "Rübenacher Straße 170, 56072 Koblenz", "stadt": "Koblenz", "telefon": "0261 - 281 0", "zeiten": "24h Notaufnahme", "notiz": "BwZKrhs", "lat": 50.3780, "lng": 7.5570 },
+  { "name": "Notaufnahme Westpfalz-Klinikum Kaiserslautern", "kategorie": "Notaufnahme", "adresse": "Hellmut-Hartert-Straße 1, 67655 Kaiserslautern", "stadt": "Kaiserslautern", "telefon": "0631 - 203 0", "zeiten": "24h Notaufnahme", "notiz": "Kaiserslautern", "lat": 49.4460, "lng": 7.7710 },
+  { "name": "Notaufnahme Klinikum Worms", "kategorie": "Notaufnahme", "adresse": "Gabriel-von-Seidl-Straße 81, 67550 Worms", "stadt": "Worms", "telefon": "06241 - 501 0", "zeiten": "24h Notaufnahme", "notiz": "Worms", "lat": 49.6350, "lng": 8.3530 }
 ]
