@@ -25,7 +25,6 @@
   .notfall a{flex:1;text-align:center;background:#991b1b;color:white;padding:13px;border-radius:12px;text-decoration:none;font-weight:700;font-size:15px;box-shadow:0 4px 12px rgba(0,0,0,.3)}
   .notfall a:nth-child(2){background:#111827}
   #alleBtn{margin:0 10px 10px;background:#111827;color:white;border:none;padding:9px;border-radius:10px;font-weight:700;cursor:pointer}
-  /* Rettungsgasse Popup */
   #rgOverlay{position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;z-index:2000;align-items:center;justify-content:center;padding:16px}
   #rgOverlay.offen{display:flex}
   #rgBox{background:white;border-radius:16px;max-width:520px;width:100%;max-height:90vh;overflow-y:auto;padding:18px}
@@ -45,7 +44,7 @@
 <body>
 <header>
   <h1>🚨 Emergency Map Deutschland</h1>
-  <p>AED • Luftrettung • Seenotretter • Malteser • Johanniter • Feuerwehr • Klinik • Wasserwacht</p>
+  <p>AED • Luftrettung • Seenotretter • Malteser • Johanniter • Feuerwehr • Notaufnahme • Wasserwacht</p>
   <button id="rettungsgasseBtn" onclick="zeigeRettungsgasse()">🚑 RETTUNGSGASSE - WAS TUN WENN DER NOTARZT HINTER DIR IST?</button>
 </header>
 <div id="fehler"></div>
@@ -60,7 +59,6 @@
   <a href="tel:116117">116 117 NOTDIENST</a>
 </div>
 
-<!-- RETTUNGSGASSE POPUP -->
 <div id="rgOverlay" onclick="if(event.target===this) schliesseRettungsgasse()">
   <div id="rgBox">
     <h2>🚑 Rettungsgasse - So geht's!</h2>
@@ -100,13 +98,13 @@ function zeigeRettungsgasse(){ document.getElementById('rgOverlay').classList.ad
 function schliesseRettungsgasse(){ document.getElementById('rgOverlay').classList.remove('offen'); }
 const map = L.map('map').setView([51.1657, 10.4515], 6);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19, attribution:'© OpenStreetMap'}).addTo(map);
-const farben = {"AED":"#dc2626","Luftrettung":"#7c3aed","Seenotretter":"#0369a1","Malteser":"#ea580c","Johanniter":"#16a34a","Feuerwehr":"#b91c1c","Polizei":"#1e40af","Klinik":"#db2777","DRK":"#e11d48","ASB":"#f59e0b","THW":"#0f766e","Apotheke":"#059669","Wasserwacht":"#0891b2"};
-const emojis = {"AED":"❤️","Luftrettung":"🚁","Seenotretter":"🛟","Malteser":"⛑️","Johanniter":"➕","Feuerwehr":"🚒","Polizei":"🚓","Klinik":"🏥","DRK":"🩸","ASB":"🟡","THW":"🔵","Apotheke":"💊","Wasserwacht":"🏊"};
+const farben = {"AED":"#dc2626","Luftrettung":"#7c3aed","Seenotretter":"#0369a1","Malteser":"#ea580c","Johanniter":"#16a34a","Feuerwehr":"#b91c1c","Polizei":"#1e40af","Notaufnahme":"#db2777","DRK":"#e11d48","ASB":"#f59e0b","THW":"#0f766e","Apotheke":"#059669","Wasserwacht":"#0891b2"};
+const emojis = {"AED":"❤️","Luftrettung":"🚁","Seenotretter":"🛟","Malteser":"⛑️","Johanniter":"➕","Feuerwehr":"🚒","Polizei":"🚓","Notaufnahme":"🏥","DRK":"🩸","ASB":"🟡","THW":"🔵","Apotheke":"💊","Wasserwacht":"🏊"};
 let alleOrte = [];
 let markerLayer = L.layerGroup().addTo(map);
 let aktivFilter = null;
 let geladeneDateien = new Set();
-const dateiProKategorie = {"Seenotretter":"seenotretter.json","Wasserwacht":"wasserwacht.json","Luftrettung":"luftrettung.json","Malteser":"malteser.json","Johanniter":"johanniter.json","Feuerwehr":"feuerwehr.json","AED":"aed.json","Polizei":"polizei.json","Klinik":"klinik.json","DRK":"drk.json","ASB":"asb.json","THW":"thw.json","Apotheke":"apotheke.json"};
+const dateiProKategorie = {"Seenotretter":"seenotretter.json","Wasserwacht":"wasserwacht.json","Luftrettung":"luftrettung.json","Malteser":"malteser.json","Johanniter":"johanniter.json","Feuerwehr":"feuerwehr.json","AED":"aed.json","Polizei":"polizei.json","Notaufnahme":"notaufnahme.json","DRK":"drk.json","ASB":"asb.json","THW":"thw.json","Apotheke":"apotheke.json"};
 function zeigeFehler(text){ const el=document.getElementById('fehler'); el.style.display='block'; el.textContent=text; }
 let cache = {};
 try{ cache = JSON.parse(localStorage.getItem('emergency_geocache') || '{}'); }catch(e){ cache = {}; }
@@ -148,7 +146,7 @@ async function ladeDatei(datei){
 function baueFilter(){
   const box = document.getElementById('filters');
   box.innerHTML = '';
-  const alleKats = ["AED","Luftrettung","Seenotretter","Malteser","Johanniter","Feuerwehr","Polizei","Klinik","DRK","ASB","THW","Apotheke","Wasserwacht"];
+  const alleKats = ["AED","Luftrettung","Seenotretter","Malteser","Johanniter","Feuerwehr","Polizei","Notaufnahme","DRK","ASB","THW","Apotheke","Wasserwacht"];
   alleKats.forEach(k=>{
     const b = document.createElement('button');
     b.type = 'button';
