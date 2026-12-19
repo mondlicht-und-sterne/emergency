@@ -45,7 +45,7 @@
 <body>
 <header>
   <h1>🚨 Emergency Map Deutschland</h1>
-  <p>Luftrettung • Seenotretter • Malteser • Johanniter • Notaufnahme • Wasserwacht • THW</p>
+  <p>Seenotretter • Notaufnahme • Wasserwacht</p>
   <p style="margin-top:6px">❤️ AED / Defibrillatoren: <a href="https://www.openaedmap.org" target="_blank" rel="noopener">Auf OpenAEDMap ansehen (OpenStreetMap)</a></p>
   <button id="rettungsgasseBtn" onclick="zeigeRettungsgasse()">🚑 RETTUNGSGASSE - WAS TUN WENN DER NOTARZT HINTER DIR IST?</button>
 </header>
@@ -100,13 +100,13 @@ function zeigeRettungsgasse(){ document.getElementById('rgOverlay').classList.ad
 function schliesseRettungsgasse(){ document.getElementById('rgOverlay').classList.remove('offen'); }
 const map = L.map('map').setView([51.1657, 10.4515], 6);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19, attribution:'© OpenStreetMap'}).addTo(map);
-const farben = {"Luftrettung":"#7c3aed","Seenotretter":"#0369a1","Malteser":"#ea580c","Johanniter":"#16a34a","Notaufnahme":"#db2777","THW":"#0f766e","Wasserwacht":"#0891b2"};
-const emojis = {"Luftrettung":"🚁","Seenotretter":"🛟","Malteser":"⛑️","Johanniter":"➕","Notaufnahme":"🏥","THW":"🔵","Wasserwacht":"🏊"};
+const farben = {"Seenotretter":"#0369a1","Notaufnahme":"#db2777","Wasserwacht":"#0891b2"};
+const emojis = {"Seenotretter":"🛟","Notaufnahme":"🏥","Wasserwacht":"🏊"};
 let alleOrte = [];
 let markerLayer = L.layerGroup().addTo(map);
 let aktivFilter = null;
 let geladeneDateien = new Set();
-const dateiProKategorie = {"Seenotretter":"seenotretter.json","Wasserwacht":"wasserwacht.json","Luftrettung":"luftrettung.json","Malteser":"malteser.json","Johanniter":"johanniter.json","Notaufnahme":"notaufnahme.json","THW":"thw.json"};
+const dateiProKategorie = {"Seenotretter":"seenotretter.json","Wasserwacht":"wasserwacht.json","Notaufnahme":"notaufnahme.json"};
 
 // WICHTIG: lat/lng direkt aus der JSON nehmen - KEIN Geocoding mehr nötig
 function setzePosition(o){
@@ -157,7 +157,7 @@ async function ladeDatei(datei){
 function baueFilter(){
   const box = document.getElementById('filters');
   box.innerHTML = '';
-  const alleKats = ["Luftrettung","Seenotretter","Malteser","Johanniter","Notaufnahme","THW","Wasserwacht"];
+  const alleKats = ["Seenotretter","Notaufnahme","Wasserwacht"];
   alleKats.forEach(k=>{
     const b = document.createElement('button');
     b.type = 'button';
@@ -176,7 +176,7 @@ function baueFilter(){
 function zeigeOrte(autoZoom){
   markerLayer.clearLayers();
   if(!aktivFilter){
-    document.getElementById('countText').textContent = '👆 Bitte oben eine Kategorie wählen, z.B. Wasserwacht oder Luftrettung';
+    document.getElementById('countText').textContent = '👆 Bitte oben eine Kategorie wählen, z.B. Wasserwacht oder Notaufnahme';
     return;
   }
   const suche = document.getElementById('search').value.toLowerCase();
