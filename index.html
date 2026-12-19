@@ -11,6 +11,7 @@
   header{background:#991b1b;color:white;padding:12px 16px}
   header h1{font-size:19px}
   header p{font-size:12px;opacity:.85}
+  header a{color:white}
   #rettungsgasseBtn{background:white;color:#991b1b;border:none;padding:9px 14px;border-radius:999px;font-weight:800;font-size:13px;cursor:pointer;margin-top:8px;width:100%}
   #filters{display:flex;gap:6px;flex-wrap:wrap;padding:10px;background:#d1d5db}
   #filters button{background:#e5e7eb;color:#111827;border:1px solid #9ca3af;padding:8px 14px;border-radius:999px;cursor:pointer;font-size:14px;font-weight:600}
@@ -44,7 +45,8 @@
 <body>
 <header>
   <h1>🚨 Emergency Map Deutschland</h1>
-  <p>AED • Luftrettung • Seenotretter • Malteser • Johanniter • Feuerwehr • Notaufnahme • Wasserwacht</p>
+  <p>Luftrettung • Seenotretter • Malteser • Johanniter • Notaufnahme • Wasserwacht • THW</p>
+  <p style="margin-top:6px">❤️ AED / Defibrillatoren: <a href="https://www.openaedmap.org" target="_blank" rel="noopener">Auf OpenAEDMap ansehen (OpenStreetMap)</a></p>
   <button id="rettungsgasseBtn" onclick="zeigeRettungsgasse()">🚑 RETTUNGSGASSE - WAS TUN WENN DER NOTARZT HINTER DIR IST?</button>
 </header>
 <div id="fehler"></div>
@@ -98,13 +100,13 @@ function zeigeRettungsgasse(){ document.getElementById('rgOverlay').classList.ad
 function schliesseRettungsgasse(){ document.getElementById('rgOverlay').classList.remove('offen'); }
 const map = L.map('map').setView([51.1657, 10.4515], 6);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19, attribution:'© OpenStreetMap'}).addTo(map);
-const farben = {"AED":"#dc2626","Luftrettung":"#7c3aed","Seenotretter":"#0369a1","Malteser":"#ea580c","Johanniter":"#16a34a","Feuerwehr":"#b91c1c","Polizei":"#1e40af","Notaufnahme":"#db2777","DRK":"#e11d48","ASB":"#f59e0b","THW":"#0f766e","Apotheke":"#059669","Wasserwacht":"#0891b2"};
-const emojis = {"AED":"❤️","Luftrettung":"🚁","Seenotretter":"🛟","Malteser":"⛑️","Johanniter":"➕","Feuerwehr":"🚒","Polizei":"🚓","Notaufnahme":"🏥","DRK":"🩸","ASB":"🟡","THW":"🔵","Apotheke":"💊","Wasserwacht":"🏊"};
+const farben = {"Luftrettung":"#7c3aed","Seenotretter":"#0369a1","Malteser":"#ea580c","Johanniter":"#16a34a","Notaufnahme":"#db2777","THW":"#0f766e","Wasserwacht":"#0891b2"};
+const emojis = {"Luftrettung":"🚁","Seenotretter":"🛟","Malteser":"⛑️","Johanniter":"➕","Notaufnahme":"🏥","THW":"🔵","Wasserwacht":"🏊"};
 let alleOrte = [];
 let markerLayer = L.layerGroup().addTo(map);
 let aktivFilter = null;
 let geladeneDateien = new Set();
-const dateiProKategorie = {"Seenotretter":"seenotretter.json","Wasserwacht":"wasserwacht.json","Luftrettung":"luftrettung.json","Malteser":"malteser.json","Johanniter":"johanniter.json","Feuerwehr":"feuerwehr.json","AED":"aed.json","Polizei":"polizei.json","Notaufnahme":"notaufnahme.json","DRK":"drk.json","ASB":"asb.json","THW":"thw.json","Apotheke":"apotheke.json"};
+const dateiProKategorie = {"Seenotretter":"seenotretter.json","Wasserwacht":"wasserwacht.json","Luftrettung":"luftrettung.json","Malteser":"malteser.json","Johanniter":"johanniter.json","Notaufnahme":"notaufnahme.json","THW":"thw.json"};
 
 // WICHTIG: lat/lng direkt aus der JSON nehmen - KEIN Geocoding mehr nötig
 function setzePosition(o){
@@ -155,7 +157,7 @@ async function ladeDatei(datei){
 function baueFilter(){
   const box = document.getElementById('filters');
   box.innerHTML = '';
-  const alleKats = ["AED","Luftrettung","Seenotretter","Malteser","Johanniter","Feuerwehr","Polizei","Notaufnahme","DRK","ASB","THW","Apotheke","Wasserwacht"];
+  const alleKats = ["Luftrettung","Seenotretter","Malteser","Johanniter","Notaufnahme","THW","Wasserwacht"];
   alleKats.forEach(k=>{
     const b = document.createElement('button');
     b.type = 'button';
